@@ -1,0 +1,622 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>酒店设计学习体系</title>
+<style>
+:root{--bg:#faf8f4;--fg:#1f1d1a;--muted:#6b665e;--line:#e3ddd2;--card:#ffffff;--accent:#8a6a3b;--ok:#2f6b45;--warn:#9a5b12;}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#171614;--fg:#ece8e1;--muted:#a39d93;--line:#34312c;--card:#201e1b;--accent:#d2b07a;--ok:#7fc69a;--warn:#e2a95c;}}
+:root[data-theme="dark"]{--bg:#171614;--fg:#ece8e1;--muted:#a39d93;--line:#34312c;--card:#201e1b;--accent:#d2b07a;--ok:#7fc69a;--warn:#e2a95c;}
+html,body{margin:0;padding:0;background:var(--bg);color:var(--fg);font-family:-apple-system,"PingFang SC","Noto Sans SC","Microsoft YaHei",sans-serif;line-height:1.7;font-size:16px;}
+</style>
+</head>
+<body>
+<header>
+<div style="max-width:960px;margin:0 auto;padding:40px 16px 16px;">
+<p style="margin:0;color:var(--accent);letter-spacing:.12em;font-size:13px;">HOTEL DESIGN · 学习与研究体系</p>
+<h1 style="margin:8px 0 12px;font-size:32px;line-height:1.25;">酒店设计学习体系</h1>
+<p style="margin:0 0 12px;color:var(--muted);">两条主线：<strong style="color:var(--fg);">A. 16 周学习体系</strong>，从行业逻辑、空间规划到完整设计流程；<strong style="color:var(--fg);">B. 资料库</strong>，整理代表性设计师、设计公司、Aman 项目与经典案例。</p>
+<p style="margin:0;font-size:14px;color:var(--muted);">标记说明：<span style="color:var(--ok);">✓</span> 已核对或可信度高；<span style="color:var(--warn);">◐</span> 我不确定，需对照官方资料核实。所有尺度数字均为行业常见参考区间，实际以品牌标准（Brand Standards）为准。</p>
+</div>
+</header>
+<section class="s"><div class="card" style="margin-top:8px;"><h4>离线资料库与图纸索引</h4><p>69 家酒店的图纸与图片索引（约 7155 张图），设计师与设计公司资料页，核实记录：<a href="library/index.html">打开资料库目录</a>。每周讲义里有“本周案例”链接。</p></div></section>
+
+<style>
+main,section.s{max-width:960px;margin:0 auto;padding:8px 16px;}
+section.s h2{font-size:24px;margin:36px 0 8px;padding-top:16px;border-top:1px solid var(--line);}
+section.s h3{font-size:18px;margin:24px 0 8px;}
+.lead{color:var(--muted);margin:0 0 12px;}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px;}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px;}
+.card h4{margin:0 0 6px;font-size:16px;}
+.card p,.card ul{margin:4px 0;font-size:14.5px;}
+.card ul{padding-left:18px;}
+.tag{display:inline-block;font-size:12px;color:var(--accent);border:1px solid var(--line);border-radius:999px;padding:0 8px;margin-right:4px;}
+.ok{color:var(--ok);} .warn{color:var(--warn);}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch;}
+table{border-collapse:collapse;width:100%;font-size:14.5px;min-width:560px;}
+th,td{border-bottom:1px solid var(--line);padding:8px 8px;text-align:left;vertical-align:top;}
+th{color:var(--muted);font-weight:600;font-size:13px;}
+.toc{display:flex;flex-wrap:wrap;gap:8px;font-size:14px;}
+.toc span{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:2px 10px;}
+</style>
+<section class="s">
+<h2>总览</h2>
+<div class="toc"><span>1 体系结构</span><span>2 核心概念</span><span>3 16 周课程</span><span>3B 逐周讲义</span><span>4 关键尺度</span><span>5 设计流程</span><span>6 设计师与公司</span><span>7 Aman 项目对照</span><span>8 经典案例</span><span>9 案例分析模板</span><span>10 工具包</span><span>11 权威资料来源</span></div>
+<div class="grid" style="margin-top:12px;">
+<div class="card"><h4>学习目标（16 周后）</h4><ul><li>说清酒店的商业逻辑：业主、管理公司、设计方各自要什么</li><li>能做一个 150–250 间客房酒店的功能策划与平面规划</li><li>能独立分析一个经典案例的空间序列与在地性</li><li>熟悉从可研到开业的完整设计流程与交付物</li></ul></div>
+<div class="card"><h4>时间投入</h4><ul><li>每周约 8–10 小时：阅读 3h、案例 3h、练习 3h</li><li>每 4 周一次小结作业</li><li>第 15–16 周做一个完整的毕业设计</li></ul></div>
+<div class="card"><h4>学习方法</h4><ul><li>先懂运营，再谈美学：酒店是一台"产生收入的机器"</li><li>每个案例都画三张图：总平面、到达序列、标准客房</li><li>建立自己的案例卡片库，统一字段（见第 9 节）</li></ul></div>
+</div>
+</section>
+
+<style>.gl td:first-child{white-space:nowrap;font-weight:600;}</style>
+<section class="s">
+<h2>2 核心概念词典</h2>
+<p class="lead">入门先掌握这些术语。它们贯穿行业会议、设计任务书和品牌标准。</p>
+<div class="tw"><table class="gl">
+<tr><th>术语</th><th>含义</th><th>为什么重要</th></tr>
+<tr><td>Keys 客房数</td><td>可售客房数量，套房按 1 key 计</td><td>几乎所有面积与造价指标都以"每间"计</td></tr>
+<tr><td>GFA / 每间面积</td><td>总建筑面积；GFA ÷ Keys 得到每间客房分摊面积</td><td>判断定位与效率的第一指标</td></tr>
+<tr><td>Bay / 开间模数</td><td>标准客房的开间宽度，决定结构柱网</td><td>客房层平面效率的核心</td></tr>
+<tr><td>FOH / BOH</td><td>前场（客人区）/ 后场（员工、货物、设备区）</td><td>好酒店客人看不到后场流线</td></tr>
+<tr><td>三条流线</td><td>客人流线、员工服务流线、货物与垃圾流线</td><td>平面规划的首要原则：互不交叉</td></tr>
+<tr><td>ADR</td><td>平均房价 Average Daily Rate</td><td>设计定位与投入上限的依据</td></tr>
+<tr><td>Occupancy</td><td>入住率</td><td>与 ADR 共同决定收入</td></tr>
+<tr><td>RevPAR</td><td>每间可售房收入 = ADR × 入住率</td><td>行业最常用的经营指标</td></tr>
+<tr><td>GOP</td><td>经营毛利 Gross Operating Profit</td><td>后场效率、人员配置直接影响 GOP</td></tr>
+<tr><td>Cost per Key</td><td>每间客房开发总成本</td><td>业主投资测算的口径</td></tr>
+<tr><td>HMA / 特许经营</td><td>酒店管理合同 / 加盟</td><td>决定由谁定品牌标准、谁审图</td></tr>
+<tr><td>Brand Standards</td><td>品牌设计与运营标准手册</td><td>设计必须满足，否则无法开业挂牌</td></tr>
+<tr><td>Technical Services</td><td>管理公司的技术服务部门，负责审图</td><td>设计方的主要"甲方之一"</td></tr>
+<tr><td>FF&amp;E</td><td>家具、固定装置与设备</td><td>室内设计的主要采购包</td></tr>
+<tr><td>OS&amp;E</td><td>运营用品：布草、餐具、客用品等</td><td>开业前采购，影响客人体验细节</td></tr>
+<tr><td>Mock-up Room</td><td>1:1 样板间</td><td>批量施工前验证客房设计的关键节点</td></tr>
+<tr><td>PIP</td><td>物业改进计划，翻新时品牌要求的整改清单</td><td>翻新项目的工作范围来源</td></tr>
+<tr><td>F&amp;B</td><td>餐饮</td><td>全服务酒店的重要收入和体验来源</td></tr>
+<tr><td>MICE</td><td>会议、奖励旅游、大会、展览</td><td>决定宴会厅与会议区规模</td></tr>
+<tr><td>Arrival Sequence</td><td>到达序列：从入口道路到进入客房的空间体验</td><td>奢华度假酒店最重要的设计手法</td></tr>
+<tr><td>Sense of Place</td><td>在地性：建筑、材料、工艺与当地文化的关联</td><td>Aman、Bawa、Kerry Hill 一派的核心</td></tr>
+<tr><td>Pre-opening</td><td>开业筹备期</td><td>设计与运营交接，常见大量现场修改</td></tr>
+</table></div>
+</section>
+
+<style>.wk h4 .n{color:var(--accent);margin-right:6px;}</style>
+<section class="s">
+<h2>3 16 周课程</h2>
+<p class="lead">五个阶段。每周包含：读什么、看哪个案例、做什么练习。逐周讲义见 3B 节，阅读书目见第 11 节。</p>
+
+<h3>阶段一 · 行业与商业逻辑（第 1–3 周）</h3>
+<div class="grid wk">
+<div class="card"><h4><span class="n">W1</span>酒店是什么生意</h4><ul><li>读：业主 / 管理公司 / 品牌 / 设计方的关系；HMA 与特许经营</li><li>案例：比较一个国际集团品牌与一个独立奢华品牌（如 Aman）</li><li>练习：画出一个项目的利益相关方关系图</li></ul></div>
+<div class="card"><h4><span class="n">W2</span>酒店类型与定位</h4><ul><li>读：经济型、精选服务、全服务、奢华、度假、生活方式、精品酒店的差异</li><li>案例：Morgans Hotel（精品酒店起点）与 Amanpuri（奢华度假起点）</li><li>练习：做一张定位矩阵（价格 × 服务深度）</li></ul></div>
+<div class="card"><h4><span class="n">W3</span>经营指标与设计的关系</h4><ul><li>读：ADR、RevPAR、GOP、Cost per Key</li><li>练习：给一个 200 间客房的城市酒店估算客房、餐饮、会议面积比例</li><li>小结作业 1：一页纸讲清"设计如何影响收益"</li></ul></div>
+</div>
+
+<h3>阶段二 · 空间规划与设计（第 4–9 周）</h3>
+<div class="grid wk">
+<div class="card"><h4><span class="n">W4</span>总体规划与功能策划</h4><ul><li>读：功能面积表（Space Program）的编制方法</li><li>练习：为 200 间全服务酒店编制面积表</li></ul></div>
+<div class="card"><h4><span class="n">W5</span>流线与后场</h4><ul><li>读：客人 / 员工 / 货物三条流线；卸货区、厨房、布草、员工区</li><li>练习：画出 BOH 泡泡图，标出所有流线交叉点并消除</li></ul></div>
+<div class="card"><h4><span class="n">W6</span>客房层与标准客房</h4><ul><li>读：开间模数、走廊形式（单廊、双廊、核心筒）、卫生间布局</li><li>案例：Park Hyatt Tokyo、Aman Tokyo 的客房</li><li>练习：设计三种标准客房（城市高端、度假、套房），1:50 平面</li></ul></div>
+<div class="card"><h4><span class="n">W7</span>大堂与到达序列</h4><ul><li>读：落客区、大堂、前台、电梯厅的关系</li><li>案例：The Chedi Muscat、Aman Tokyo 的到达体验</li><li>练习：用 8–10 张草图讲一个到达序列</li></ul></div>
+<div class="card"><h4><span class="n">W8</span>餐饮、宴会、SPA 与泳池</h4><ul><li>读：餐厅与厨房的服务关系；宴会厅净高与分隔；SPA 动线</li><li>练习：一层公区平面（全日餐厅、酒廊、宴会前厅）</li></ul></div>
+<div class="card"><h4><span class="n">W9</span>室内、材料、灯光</h4><ul><li>读：FF&amp;E 规范书、材料耐久性、灯光分层（基础 / 重点 / 氛围）</li><li>练习：为一间客房做材料板与灯光回路图</li><li>小结作业 2：完整的标准客房设计包</li></ul></div>
+</div>
+
+<h3>阶段三 · 度假酒店与设计大师（第 10–12 周）</h3>
+<div class="grid wk">
+<div class="card"><h4><span class="n">W10</span>热带现代主义与在地性</h4><ul><li>读：Geoffrey Bawa 的作品与思想</li><li>案例：Heritance Kandalama、Jetwing Lighthouse</li><li>练习：分析建筑如何处理地形、气候与景观</li></ul></div>
+<div class="card"><h4><span class="n">W11</span>Aman 体系</h4><ul><li>读：Adrian Zecha 的经营理念；Ed Tuttle、Kerry Hill、Jean-Michel Gathy 的差异</li><li>案例：Amanpuri、Amanusa、Amangiri、Amanfayun</li><li>练习：比较三位设计师各一个项目的总平面与客房</li></ul></div>
+<div class="card"><h4><span class="n">W12</span>当代度假与城市精品</h4><ul><li>案例：The Chedi Muscat、Fogo Island Inn、Alila Yangshuo、The Upper House</li><li>小结作业 3：完成 6 张标准化案例卡片</li></ul></div>
+</div>
+
+<h3>阶段四 · 设计流程与落地（第 13–14 周）</h3>
+<div class="grid wk">
+<div class="card"><h4><span class="n">W13</span>设计阶段与交付物</h4><ul><li>读：概念、方案、扩初、施工图、招标、施工配合（见第 5 节）</li><li>练习：为一个项目排设计进度表，标出品牌审图节点</li></ul></div>
+<div class="card"><h4><span class="n">W14</span>采购、样板间与开业</h4><ul><li>读：FF&amp;E / OS&amp;E 采购、样板间验收、开业前筹备</li><li>练习：写一份样板间检查清单（约 50 项）</li></ul></div>
+</div>
+
+<h3>阶段五 · 毕业设计（第 15–16 周）</h3>
+<div class="card wk"><h4><span class="n">W15–16</span>一个 60–80 间客房的精品度假酒店</h4><ul><li>场地自选（例如一个你熟悉的海岸或山地）</li><li>交付：定位说明、面积表、总平面、到达序列草图、标准客房与别墅平面、公区平面、材料板、一页经营假设</li><li>自评：用第 9 节模板分析自己的方案</li></ul></div>
+</section>
+
+<style>
+details.lz{background:var(--card);border:1px solid var(--line);border-radius:10px;margin:10px 0;padding:0 16px;}
+details.lz>summary{cursor:pointer;padding:14px 0;font-weight:600;font-size:16px;list-style:none;}
+details.lz>summary::-webkit-details-marker{display:none;}
+details.lz>summary .n{color:var(--accent);margin-right:8px;}
+details.lz[open]>summary{border-bottom:1px solid var(--line);margin-bottom:8px;}
+details.lz h5{font-size:15px;margin:16px 0 4px;color:var(--accent);}
+details.lz p,details.lz li{font-size:15px;}
+details.lz ul,details.lz ol{padding-left:20px;margin:4px 0;}
+details.ans{border-left:3px solid var(--line);padding:2px 12px;margin:6px 0;}
+details.ans summary{cursor:pointer;color:var(--muted);font-size:14px;}
+.note{font-size:13px;color:var(--muted);}
+</style>
+<section class="s">
+<h2>3B 逐周讲义</h2>
+<p class="lead">点开每一周阅读。每周结构相同：本周目标 → 讲义 → 练习（附参考答案或评分要点）→ 3 道自测题。讲义中的数字是教学用参考值，实际项目以品牌标准为准。</p>
+
+<h3>阶段一 · 行业与商业逻辑</h3>
+
+<details class="lz"><summary><span class="n">W1</span>酒店是什么生意</summary><h5>本周案例（含图纸索引）</h5><p><a href="library/hotels/amanpuri.html">普吉岛安缦普瑞 Amanpuri</a>（图纸约 0 张，照片约 50 张）；<a href="library/hotels/park-hyatt-tokyo.html">东京柏悦酒店 Park Hyatt Tokyo</a>（图纸约 0 张，照片约 44 张）；<a href="library/hotels/morgans-hotel.html">摩根酒店（纽约） Morgans Hotel New York</a>（图纸约 0 张，照片约 10 张）</p>
+<h5>本周目标</h5><p>理解一个酒店项目里有哪些角色，各自要什么，以及设计师在其中的位置。</p>
+<h5>讲义</h5>
+<p><strong>1. 四个核心角色。</strong>业主（Owner）出钱、拥有资产，关心投资回报和资产价值；管理公司 / 品牌（Operator / Brand）负责经营，收取管理费，关心品牌一致性和经营效率；设计方（建筑、室内、景观等）把定位转化为空间；客人用房价为体验付费。设计师的委托方通常是业主，但图纸必须通过管理公司的技术服务部门审批，所以设计师实际上有"两个甲方"。</p>
+<p><strong>2. 三种合作模式。</strong></p>
+<ul><li><strong>管理合同（HMA）</strong>：业主拥有物业，管理公司以业主名义经营，收取基本管理费（通常按营业收入的百分比）和奖励管理费（通常按 GOP 的百分比）。豪华酒店多用这种模式。</li>
+<li><strong>特许经营（Franchise）</strong>：业主自己或请第三方经营，挂品牌并付加盟费，必须遵守品牌标准。中档和精选服务酒店常见。</li>
+<li><strong>独立酒店</strong>：不挂国际品牌，设计自由度最高，但要自己承担获客和运营能力。很多经典精品酒店属于这一类。</li></ul>
+<p><strong>3. 设计在这门生意里的作用。</strong>设计同时影响收入（定价能力、入住率、餐饮和会议收入）和成本（建造成本、运营人工、能耗、维护）。一个漂亮但后场流线混乱的酒店，每年都要多付人工费。这是酒店设计和一般建筑设计最大的不同：<strong>它是一台要长期运转、产生利润的机器</strong>。</p>
+<p><strong>4. Aman 的特殊性。</strong>Aman 的创始人 Adrian Zecha 采用了与大集团相反的路径：客房少（很多度假村只有几十间）、员工与客人比例高、几乎没有统一的"品牌标准外观"，而是让每家酒店贴合当地。它证明了"小而贵"的模式可以成立，也让设计师成为品牌的核心资产。</p>
+<h5>练习</h5><p>选一家你住过或熟悉的酒店，画出利益相关方关系图：业主、管理公司、品牌、设计各方、主要供应商，用箭头标出"谁付钱给谁""谁审批谁"。</p>
+<details class="ans"><summary>评分要点</summary><ul><li>区分了业主与管理公司（很多人以为是同一家）</li><li>标出了技术服务部门审图这条线</li><li>标出了管理费的两部分（基本费、奖励费）</li><li>说明了这家酒店属于哪种合作模式，以及判断依据</li></ul></details>
+<h5>自测</h5>
+<ol><li>为什么说设计师有"两个甲方"？</li><li>管理合同和特许经营的核心区别是什么？</li><li>Aman 的模式在客房数和员工配置上有什么特点？</li></ol>
+<details class="ans"><summary>参考答案</summary><ol><li>委托合同来自业主，但图纸要通过管理公司技术服务部门审批，不通过就不能挂牌开业。</li><li>管理合同由管理公司经营；特许经营由业主（或第三方）经营，只使用品牌和标准。</li><li>客房少、员工与客人比例高、不追求统一外观，强调在地性。</li></ol></details>
+</details>
+
+<details class="lz"><summary><span class="n">W2</span>酒店类型与定位</summary><h5>本周案例（含图纸索引）</h5><p><a href="library/hotels/morgans-hotel.html">摩根酒店（纽约） Morgans Hotel New York</a>（图纸约 0 张，照片约 10 张）；<a href="library/hotels/london-edition.html">伦敦艾迪逊酒店 The London EDITION The London EDITION</a>（图纸约 0 张，照片约 96 张）；<a href="library/hotels/amanpuri.html">普吉岛安缦普瑞 Amanpuri</a>（图纸约 0 张，照片约 50 张）</p>
+<h5>本周目标</h5><p>能区分主要酒店类型，并说出每种类型对空间设计的不同要求。</p>
+<h5>讲义</h5>
+<p><strong>1. 按服务深度分。</strong></p>
+<ul><li><strong>经济型 / 有限服务</strong>：几乎只有客房和简单早餐区。设计重点是客房效率和低造价。</li>
+<li><strong>精选服务</strong>：客房为主，配一个多功能的公区（早餐、酒吧、工作区合一），少量会议。</li>
+<li><strong>全服务</strong>：多个餐厅、宴会厅、会议、健身泳池。公区面积大，后场复杂。</li>
+<li><strong>奢华</strong>：大客房、高服务比例、精细材料，公区追求体验而不是功能齐全。</li></ul>
+<p><strong>2. 按区位和客源分。</strong>城市商务酒店重视会议、行政酒廊、交通；度假酒店重视景观、泳池、SPA、餐饮多样性，客人停留时间长；机场、会展酒店重视效率与会议规模。</p>
+<p><strong>3. 精品与生活方式酒店。</strong>1984 年纽约的 Morgans Hotel（室内设计 Andrée Putman）通常被视为精品酒店的起点：房间小，但风格鲜明，设计本身就是卖点。之后 Ian Schrager 与 Philippe Starck 的 Royalton、Paramount、Delano 把大堂变成"城市客厅"和社交场所，形成了"生活方式酒店"。今天很多国际集团都有这类品牌。</p>
+<p><strong>4. 定位如何变成空间。</strong>定位最终会落到几个数字上：每间客房面积、公区与客房的比例、餐饮座位数、宴会厅大小、员工与客房比。学会把一句定位描述翻译成这些数字，是酒店设计入门的关键一步。</p>
+<h5>练习</h5><p>做一张定位矩阵：横轴是房价，纵轴是服务深度。把你知道的 10 家酒店（含 Aman、一家国际集团全服务酒店、一家精品酒店）放进去，并写出每家的客房面积大概范围。</p>
+<details class="ans"><summary>评分要点</summary><ul><li>能解释为什么某些酒店价格高但服务配置不全（例如精品酒店）</li><li>客房面积与定位基本对应（见第 4 节参考区间）</li><li>至少指出一个"定位与空间不匹配"的例子并说明原因</li></ul></details>
+<h5>自测</h5>
+<ol><li>精选服务酒店的公区有什么典型做法？</li><li>度假酒店和城市酒店在设计重点上的三个差异？</li><li>通常被视为第一家精品酒店的是哪家，设计师是谁？</li></ol>
+<details class="ans"><summary>参考答案</summary><ol><li>一个多功能公区，早餐、酒吧、工作和社交合一，减少面积和人工。</li><li>景观与总图布局；泳池、SPA 等休闲设施；客人停留时间长导致餐饮需要多样化（任答三点合理即可）。</li><li>纽约 Morgans Hotel（1984），Andrée Putman。</li></ol></details>
+</details>
+
+<details class="lz"><summary><span class="n">W3</span>经营指标与设计的关系</summary><h5>本周案例（含图纸索引）</h5><p><a href="library/hotels/one-and-only-reethi-rah.html">马尔代夫唯一·瑞提拉 One&amp;Only Reethi Rah, Maldives</a>（图纸约 1 张，照片约 636 张）；<a href="library/hotels/the-setai-miami-beach.html">迈阿密海滩赛泰酒店 The Setai Miami Beach</a>（图纸约 0 张，照片约 536 张）；<a href="library/hotels/conservatorium-amsterdam.html">阿姆斯特丹音乐学院酒店 Conservatorium Hotel Conservatorium Hotel Amsterdam</a>（图纸约 15 张，照片约 71 张）</p>
+<h5>本周目标</h5><p>能用 ADR、入住率、RevPAR、GOP 解释一个设计决策的经济影响。</p>
+<h5>讲义</h5>
+<p><strong>1. 收入端。</strong>客房收入 = 客房数 × 365 × 入住率 × ADR。RevPAR = ADR × 入住率，用来比较不同酒店的客房经营能力。全服务酒店还有餐饮、会议、SPA 等收入。</p>
+<p><strong>2. 成本端。</strong>开发成本常用"每间客房总投资"（Cost per Key）衡量；运营成本中最大的是人工。后场设计直接影响人工：布草间离客房远一倍，客房服务员每天就要多走很多路。</p>
+<p><strong>3. 一个简化算例（教学用，数字为假设）。</strong>某酒店 200 间房，ADR 1,200 元，入住率 70%：</p>
+<ul><li>RevPAR = 1,200 × 70% = 840 元</li><li>年客房收入 = 200 × 365 × 840 ≈ 6,132 万元</li><li>如果设计提升让 ADR 提高 100 元、入住率不变，年客房收入增加 200 × 365 × 0.7 × 100 ≈ 511 万元</li></ul>
+<p>这就是业主愿意为好设计付费的原因。反过来，如果为了效果把客房数从 200 减到 180，就要用更高的房价补回收入。</p>
+<p><strong>4. 设计师要会的问题。</strong>每做一个重要决定，都问三件事：它让客人愿意多付钱吗？它增加了建造成本还是运营成本？它是否违反品牌标准？</p>
+<h5>练习</h5><p>写一页纸：《设计如何影响收益》。用上面的公式，举两个例子：一个提升收入的设计决策，一个降低运营成本的设计决策。</p>
+<details class="ans"><summary>参考思路</summary><ul><li>提升收入：把屋顶做成景观酒吧，带来非住客餐饮收入；把部分标准间做成可连通的家庭房，提高度假季房价。</li><li>降低成本：每层设布草间并靠近服务电梯；厨房与各餐厅同层或垂直对位，减少送餐距离；选择耐用、易清洁的材料。</li></ul></details>
+<h5>自测</h5>
+<ol><li>RevPAR 的公式？</li><li>酒店运营中最大的成本项通常是什么，设计如何影响它？</li><li>ADR 1,000、入住率 80%，RevPAR 是多少？</li></ol>
+<details class="ans"><summary>参考答案</summary><ol><li>ADR × 入住率（或客房收入 ÷ 可售客房间夜数）。</li><li>人工。后场流线、服务间位置、厨房布局、材料是否好清洁都会影响用工量。</li><li>800。</li></ol></details>
+<p class="note">阶段一小结作业：提交《设计如何影响收益》一页纸 + 利益相关方关系图 + 定位矩阵。</p>
+</details>
+
+<h3>阶段二 · 空间规划与设计</h3>
+
+<details class="lz"><summary><span class="n">W4</span>总体规划与功能策划</summary><h5>本周案例（含图纸索引）</h5><p><a href="library/hotels/amanzoe.html">希腊安缦佐 Amanzoe</a>（图纸约 12 张，照片约 102 张）；<a href="library/hotels/alila-yangshuo.html">阳朔糖舍 Alila Yangshuo</a>（图纸约 19 张，照片约 120 张）；<a href="library/hotels/tsingpu-yangzhou.html">扬州青普瘦西湖文化行馆 Tsingpu Yangzhou Retreat</a>（图纸约 15 张，照片约 52 张）</p>
+<h5>本周目标</h5><p>学会编制面积表（Space Program），这是一切平面设计的起点。</p>
+<h5>讲义</h5>
+<p><strong>1. 面积表是什么。</strong>它列出酒店每一个功能区的面积，通常分为：客房区、公共区（大堂、餐饮、会议、康体）、后场区（厨房、员工、仓储、行政、工程）、机电设备区。管理公司通常会给出各类区域的最低要求。</p>
+<p><strong>2. 编制顺序。</strong></p>
+<ol><li>确定客房数与房型配比（标准间、套房比例）</li><li>按标准客房面积算客房净面积，再乘以客房层效率系数，得到客房层总面积</li><li>根据定位确定餐饮座位数、宴会厅规模、康体配置</li><li>按公区面积推算厨房和后场</li><li>加上机电设备面积，汇总得到总建筑面积，并计算每间分摊面积</li></ol>
+<p><strong>3. 检查方法。</strong>算完后用"每间分摊面积"和"客房区占比"与同类酒店对比。如果全服务酒店每间分摊只有 55 ㎡，说明公区或后场明显不够。</p>
+<p>完整的 200 间客房面积表示例见第 10 节工具包。</p>
+<h5>练习</h5><p>为一家 200 间客房的高端全服务城市酒店编制面积表。先自己做，再对照第 10 节示例。</p>
+<details class="ans"><summary>评分要点</summary><ul><li>四大类面积齐全，没有漏掉后场和机电</li><li>客房层效率系数合理（约 1.3–1.45，即走廊、核心筒、服务间占客房净面积的 30–45%）</li><li>每间分摊面积落在 80–110 ㎡ 区间，或能解释偏离原因</li></ul></details>
+<h5>自测</h5>
+<ol><li>面积表的四大类是什么？</li><li>为什么后场面积要根据公区面积来推算？</li><li>每间分摊面积偏低通常说明什么？</li></ol>
+<details class="ans"><summary>参考答案</summary><ol><li>客房区、公共区、后场区、机电设备区。</li><li>餐饮、宴会越多，需要的厨房、仓储、员工越多。</li><li>公区或后场配置不足，可能无法满足品牌标准或运营需要。</li></ol></details>
+</details>
+
+<details class="lz"><summary><span class="n">W5</span>流线与后场</summary><h5>本周案例（含图纸索引）</h5><p><a href="library/hotels/conservatorium-amsterdam.html">阿姆斯特丹音乐学院酒店 Conservatorium Hotel Conservatorium Hotel Amsterdam</a>（图纸约 15 张，照片约 71 张）；<a href="library/hotels/alila-yangshuo.html">阳朔糖舍 Alila Yangshuo</a>（图纸约 19 张，照片约 120 张）；<a href="library/hotels/the-opposite-house.html">北京瑜舍 The Opposite House The Opposite House, Beijing</a>（图纸约 5 张，照片约 80 张）</p>
+<h5>本周目标</h5><p>理解三条流线分离的原则，能画出后场功能关系图。</p>
+<h5>讲义</h5>
+<p><strong>1. 三条流线。</strong></p>
+<ul><li><strong>客人流线</strong>：落客区 → 大堂 → 前台 → 客梯 → 客房走廊 → 客房；以及去餐厅、宴会、康体的路线。</li>
+<li><strong>员工服务流线</strong>：员工入口 → 打卡与更衣 → 员工餐厅 → 工作岗位；服务电梯 → 各层服务间。</li>
+<li><strong>货物与垃圾流线</strong>：卸货区 → 收货与检验 → 各类仓库 → 厨房 / 布草 / 工程；垃圾反向流出，与干净货物分开。</li></ul>
+<p>原则：<strong>客人永远不应看到后场</strong>；干净与脏的物品不交叉；服务电梯与客梯分开。</p>
+<p><strong>2. 后场的核心区块。</strong>卸货与收货、主厨房及备餐间、布草与洗衣、员工区（更衣、餐厅、培训）、工程与维修、仓库、行政办公、保安与监控。</p>
+<p><strong>3. 关键关系。</strong>主厨房要靠近宴会厅和主要餐厅；宴会厅要有独立的服务走廊连到厨房；每层客房要有服务间（放布草车、清洁用品），紧邻服务电梯。</p>
+<p><strong>4. 度假酒店的特殊情况。</strong>客房分散的度假酒店常用地下服务通道或隐蔽的服务道路，让送餐车和清洁车不穿过客人的花园小径。</p>
+<h5>练习</h5><p>画一张后场泡泡图（Bubble Diagram），用三种颜色画出三条流线，标出所有交叉点，然后调整布局消除交叉。</p>
+<details class="ans"><summary>评分要点</summary><ul><li>卸货区 → 收货 → 仓库 → 厨房的顺序正确</li><li>垃圾间与干净货物入口分开，或至少分时使用</li><li>宴会厅有服务走廊，不需要穿过前厅送菜</li><li>员工入口独立，并经过打卡 / 保安</li></ul></details>
+<h5>自测</h5>
+<ol><li>三条流线分别是什么？</li><li>宴会厅送菜为什么需要独立服务走廊？</li><li>分散式度假酒店如何解决服务流线问题？</li></ol>
+<details class="ans"><summary>参考答案</summary><ol><li>客人、员工服务、货物与垃圾。</li><li>避免服务员和餐车穿过客人区域，同时保证上菜速度。</li><li>地下服务通道、隐蔽的服务道路或分区服务站。</li></ol></details>
+</details>
+
+<details class="lz"><summary><span class="n">W6</span>客房层与标准客房</summary><h5>本周案例（含图纸索引）</h5><p><a href="library/hotels/aman-new-york.html">纽约安缦 Aman New York</a>（图纸约 3 张，照片约 48 张）；<a href="library/hotels/benesse-house.html">倍乐生之家（直岛） Benesse House, Naoshima</a>（图纸约 13 张，照片约 112 张）；<a href="library/hotels/juvet-landscape-hotel.html">挪威尤韦特景观酒店 Juvet Landscape Hotel</a>（图纸约 13 张，照片约 92 张）</p>
+<h5>本周目标</h5><p>掌握客房层平面类型和标准客房的基本尺度，能画出合格的客房平面。</p>
+<h5>讲义</h5>
+<p><strong>1. 客房层平面类型。</strong></p>
+<ul><li><strong>双面走廊（板式）</strong>：走廊两侧都是客房，效率最高，城市酒店最常见。</li>
+<li><strong>单面走廊</strong>：只有一侧客房，效率低，但所有房间朝向景观，度假酒店常用。</li>
+<li><strong>中心核心筒（塔式）</strong>：电梯、楼梯在中间，客房环绕，高层城市酒店常用。</li></ul>
+<p><strong>2. 标准客房的构成。</strong>从门口往里：入口过渡区（衣柜、迷你吧）→ 卫生间（常在入口一侧）→ 卧室（床、书桌、休息区）→ 窗。开间决定床能否横放和休息区的宽度，进深决定能否放下大卫生间。</p>
+<p><strong>3. 柱网。</strong>常见做法是"两间客房对应一个柱跨"，例如开间 4.2 m 时柱距约 8.4 m。这样客房层柱网还能兼顾下面公区和地下车库的需要。</p>
+<p><strong>4. 卫生间趋势。</strong>高端酒店多做干湿分离：淋浴、马桶、洗手台各自独立；奢华酒店常有独立浴缸和双洗手盆。Aman 等奢华品牌的客房里，卫生间面积有时接近卧室。</p>
+<p><strong>5. 案例观察。</strong>Aman Tokyo 的客房位于大厦高层，房间大、采用日式木格栅与和纸，浴缸靠窗；Park Hyatt Tokyo 则以"住宅感"著称。观察时关注：床的朝向与窗的关系、卫生间是否开向卧室、灯光如何分层。</p>
+<h5>练习</h5><p>按 1:50 画三种客房：城市高端标准间（约 40 ㎡）、度假客房（约 55 ㎡，带阳台）、一室一厅套房（约 80 ㎡）。</p>
+<details class="ans"><summary>评分要点</summary><ul><li>床边至少留出可通行的宽度，床尾与家具之间有足够通道</li><li>卫生间门开启不与入口门冲突</li><li>衣柜、迷你吧、行李架位置合理</li><li>标出插座与开关位置（床头、书桌）</li><li>套房的客厅可以独立接待，不必穿过卧室</li></ul></details>
+<h5>自测</h5>
+<ol><li>三种客房层平面类型各适合什么项目？</li><li>"两间客房对一个柱跨"有什么好处？</li><li>开间和进深分别影响什么？</li></ol>
+<details class="ans"><summary>参考答案</summary><ol><li>双面走廊：城市酒店，效率高；单面走廊：度假酒店，全景观；核心筒：高层塔楼。</li><li>结构经济，并与下层公区和车库柱网协调。</li><li>开间影响床的摆放和休息区宽度；进深影响卫生间大小和入口区布置。</li></ol></details>
+</details>
+
+<details class="lz"><summary><span class="n">W7</span>大堂与到达序列</summary><h5>本周案例（含图纸索引）</h5><p><a href="library/hotels/chedi-muscat.html">马斯喀特切迪酒店 The Chedi Muscat</a>（图纸约 2 张，照片约 587 张）；<a href="library/hotels/aman-tokyo.html">东京安缦 Aman Tokyo</a>（图纸约 0 张，照片约 62 张）；<a href="library/hotels/upper-house.html">香港奕居 The Upper House The Upper House Hong Kong</a>（图纸约 0 张，照片约 21 张）</p>
+<h5>本周目标</h5><p>理解"到达序列"这一奢华酒店最重要的设计手法，并能用草图讲出一个序列。</p>
+<h5>讲义</h5>
+<p><strong>1. 什么是到达序列。</strong>客人从离开公路开始，经过入口道路、落客区、门厅、大堂、走廊，最后进入客房的整个空间体验。好的序列像一段电影：有压缩与释放、明与暗、看见与隐藏。</p>
+<p><strong>2. 常用手法。</strong></p>
+<ul><li><strong>延迟揭示</strong>：先遮住主要景观，走到某一点才突然看到海或山。</li>
+<li><strong>轴线与对称</strong>：用一条长轴线建立仪式感，Ed Tuttle 和 Jean-Michel Gathy 都常用。</li>
+<li><strong>水与反射</strong>：在轴线上布置水池，让建筑和天空倒映，降低声音和速度。</li>
+<li><strong>尺度变化</strong>：低矮的门廊之后进入高大的空间，制造释放感。</li></ul>
+<p><strong>3. 案例：The Chedi Muscat。</strong>Gathy 团队研究了阿曼的城堡与村落，用传统比例组织全部空间；轴线、对称、反射水池和整齐的棕榈林让到达过程安静而有秩序。</p>
+<p><strong>4. 城市酒店的版本。</strong>城市里常常没有入口道路，到达序列被压缩到垂直方向。Aman Tokyo 和很多高层酒店把大堂放在顶层（空中大堂），客人从地面专用电梯直达，用"上升"代替"穿过花园"。The Upper House 则不设传统前台，客人直接被带到房间办理入住。</p>
+<h5>练习</h5><p>选一个案例（或你自己的设计），用 8–10 张草图讲它的到达序列，每张标注：看到什么、听到什么、空间高低与明暗。</p>
+<details class="ans"><summary>评分要点</summary><ul><li>序列有明确的节奏（压缩 → 释放）</li><li>至少使用两种手法（延迟揭示、轴线、水、尺度变化）</li><li>说明了落客区、行李和服务流线如何不干扰客人体验</li></ul></details>
+<h5>自测</h5>
+<ol><li>到达序列从哪里开始？</li><li>举出三种到达序列的常用手法。</li><li>城市高层酒店怎样做到达序列？</li></ol>
+<details class="ans"><summary>参考答案</summary><ol><li>从离开公共道路、进入酒店范围开始，而不是从大堂门口。</li><li>延迟揭示、轴线与对称、水与反射、尺度变化（任选三个）。</li><li>空中大堂、专用电梯、取消传统前台等，把水平序列转为垂直序列。</li></ol></details>
+</details>
+
+<details class="lz"><summary><span class="n">W8</span>餐饮、宴会、SPA 与泳池</summary><h5>本周案例（含图纸索引）</h5><p><a href="library/hotels/7132-hotel-vals.html">7132 酒店与瓦尔斯温泉浴场 7132 Hotel &amp; Therme Vals</a>（图纸约 7 张，照片约 119 张）；<a href="library/hotels/chedi-muscat.html">马斯喀特切迪酒店 The Chedi Muscat</a>（图纸约 2 张，照片约 587 张）；<a href="library/hotels/rosewood-hong-kong.html">香港瑰丽酒店 Rosewood Hong Kong</a>（图纸约 1 张，照片约 59 张）</p>
+<h5>本周目标</h5><p>掌握主要公区的功能关系和基本尺度。</p>
+<h5>讲义</h5>
+<p><strong>1. 餐饮。</strong>全服务酒店通常有：全日餐厅（早餐主力，座位数常按客房数的一定比例配置）、特色餐厅、大堂吧 / 酒吧、行政酒廊、客房送餐。每个餐厅都需要备餐间，并与主厨房有便捷的服务通道。餐厅用餐区净面积常按每座约 1.1–1.9 ㎡ 估算，计入备餐和通道的毛面积约 2.0–2.8 ㎡（见第 4 节）。</p>
+<p><strong>2. 宴会与会议。</strong>宴会厅要无柱，可用活动隔断分成 2–3 个小厅，每个小厅都要有独立出入口和服务门。宴会前厅的大小没有通用比例，我查到的一个高端酒店原型中前厅约为宴会厅的 85%，可见前厅往往比想象的大。家具储藏间常按宴会厅面积的 10–15% 配置（据 CoStar 的一篇行业文章）。宴会厅旁必须有家具储藏间，否则椅子和桌子会堆在走廊里。</p>
+<p><strong>3. SPA。</strong>流线是：接待 → 更衣 → 湿区（桑拿、蒸汽、水疗池）→ 理疗室 → 休息区。理疗室要安静、可调光，干湿分区清楚。Aman 等品牌把 SPA 当作核心体验，比例往往比城市酒店大。</p>
+<p><strong>4. 泳池。</strong>度假酒店的泳池常常是视觉中心，位置要考虑日照、风向、视线和私密性。城市酒店的泳池多在屋顶或裙楼，结构荷载和防水是关键。</p>
+<p><strong>5. 关系原则。</strong>噪音大的功能（宴会、酒吧）远离客房；宴会厅的人流高峰不要和大堂入住流线冲突，必要时设独立入口。</p>
+<h5>练习</h5><p>为 200 间客房的城市酒店设计公区一层平面：大堂、全日餐厅（约 180 座）、大堂吧、宴会前厅，标出与厨房的服务关系。</p>
+<details class="ans"><summary>评分要点</summary><ul><li>全日餐厅与厨房同层或有直接服务电梯</li><li>宴会客人可以不穿过大堂入住区</li><li>大堂吧在前台视线内，方便服务</li><li>卫生间位置对餐厅和宴会都方便</li></ul></details>
+<h5>自测</h5>
+<ol><li>宴会厅设计的三个基本要求？</li><li>SPA 的基本流线？</li><li>为什么宴会厅需要独立入口？</li></ol>
+<details class="ans"><summary>参考答案</summary><ol><li>无柱、可分隔且各自有出入口、有服务走廊和家具储藏（任答三点）。</li><li>接待 → 更衣 → 湿区 → 理疗 → 休息。</li><li>大型活动人流集中，与住客入住流线冲突，影响住客体验和安全疏散。</li></ol></details>
+</details>
+
+<details class="lz"><summary><span class="n">W9</span>室内、材料、灯光</summary><h5>本周案例（含图纸索引）</h5><p><a href="library/hotels/aman-kyoto.html">京都安缦 Aman Kyoto</a>（图纸约 1 张，照片约 67 张）；<a href="library/hotels/hoshinoya-tokyo.html">虹夕诺雅东京 HOSHINOYA Tokyo</a>（图纸约 0 张，照片约 81 张）；<a href="library/hotels/waterhouse-south-bund.html">上海水舍 The Waterhouse at South Bund</a>（图纸约 19 张，照片约 40 张）</p>
+<h5>本周目标</h5><p>能为一间客房做材料选择和灯光设计，理解 FF&amp;E 规范书。</p>
+<h5>讲义</h5>
+<p><strong>1. 材料的三个标准。</strong>美观之外，酒店材料要满足：耐用（每天被拖行李箱、清洁剂擦拭）、易维护（局部损坏能单独更换）、符合消防与环保规范。地毯、墙布、台面要看耐磨等级和阻燃等级。</p>
+<p><strong>2. 在地材料。</strong>Aman 和 Kerry Hill 的作品大量使用当地石材、木材和工艺：东京的和纸与木作、Amangiri 与沙漠同色的混凝土。好的在地材料既有故事，也往往更适应当地气候。</p>
+<p><strong>3. 灯光分层。</strong></p>
+<ul><li><strong>基础照明</strong>：保证基本亮度，常用筒灯或灯槽。</li><li><strong>重点照明</strong>：照亮艺术品、台面、床头阅读。</li><li><strong>氛围照明</strong>：落地灯、台灯、灯带，决定夜晚的感觉。</li></ul>
+<p>客房要设计"场景"：进门、阅读、睡眠、夜间起夜。床头要能一键关闭全部灯光。一般照明色温约 2700–3000K，梳妆镜灯约 3000–3500K，让肤色看得准。</p>
+<p><strong>4. FF&amp;E 规范书。</strong>每件家具、灯具、装饰都有一页：编号、位置、尺寸、材料、颜色、供应商、数量、图片和图纸。它是采购和验收的依据。</p>
+<h5>练习</h5><p>为 W6 设计的标准间做一块材料板（6–10 种材料）和一张灯光回路图（标出每个灯、开关位置和场景）。</p>
+<details class="ans"><summary>评分要点</summary><ul><li>每种材料写明耐用和维护理由</li><li>三层灯光都有</li><li>入口和床头都能控制主要灯光</li><li>夜灯不会照醒同住的人</li></ul></details>
+<h5>自测</h5>
+<ol><li>酒店材料除了美观还要满足哪三个标准？</li><li>灯光的三个层次？</li><li>FF&amp;E 规范书每一项通常包含哪些信息？</li></ol>
+<details class="ans"><summary>参考答案</summary><ol><li>耐用、易维护、符合消防和环保规范。</li><li>基础、重点、氛围。</li><li>编号、位置、尺寸、材料颜色、供应商、数量、图片和图纸。</li></ol></details>
+<p class="note">阶段二小结作业：提交完整的标准客房设计包（平面、立面、材料板、灯光图、2 页 FF&amp;E 规范书示例）。</p>
+</details>
+
+<h3>阶段三 · 度假酒店与设计大师</h3>
+
+<details class="lz"><summary><span class="n">W10</span>热带现代主义与在地性</summary><h5>本周案例（含图纸索引）</h5><p><a href="library/hotels/heritance-kandalama.html">坎达拉玛遗产酒店 Heritance Kandalama</a>（图纸约 5 张，照片约 87 张）；<a href="library/hotels/jetwing-lighthouse.html">加勒灯塔酒店 Jetwing Lighthouse, Galle</a>（图纸约 0 张，照片约 65 张）；<a href="library/hotels/lunuganga.html">卢努甘加庄园（Bawa 故居花园，现可入住） Lunuganga</a>（图纸约 0 张，照片约 71 张）</p>
+<h5>本周目标</h5><p>理解 Geoffrey Bawa 的设计思想，以及它如何影响后来的度假酒店。</p>
+<h5>讲义</h5>
+<p><strong>1. 热带现代主义。</strong>二十世纪中期在热带地区发展起来的现代建筑：用现代的空间组织，结合深出檐、通风、遮阳、庭院、廊道等适应气候的做法。Bawa 是其中最重要的人物。</p>
+<p><strong>2. Bawa 的方法。</strong></p>
+<ul><li>建筑服从景观：建筑沿地形展开，而不是推平场地。</li><li>室内外界限模糊：开敞的廊道和亭子，让风和光进入。</li><li>借景与框景：用柱廊和开口把远处的湖、海"框"进来。</li><li>本地工艺：使用当地材料和匠人。</li></ul>
+<p><strong>3. 两个案例。</strong>Heritance Kandalama（1994）沿岩壁展开，屋顶和立面被植物覆盖，从远处看建筑几乎消失。Jetwing Lighthouse（1997）位于海边岩石上，著名的螺旋楼梯把到达过程变成一段叙事。</p>
+<p><strong>4. 影响。</strong>Bawa 的思想通过 Kerry Hill 等建筑师，深刻影响了 1990 年代以后的亚洲度假酒店，包括多家 Aman。</p>
+<h5>练习</h5><p>分析 Kandalama 的总平面：建筑如何处理地形、朝向、风和景观？写 800 字并附一张分析图。</p>
+<details class="ans"><summary>评分要点</summary><ul><li>说明了建筑为何沿岩壁而不是在平地上展开</li><li>指出了通风与遮阳的具体做法</li><li>分析了客人视线与水库景观的关系</li></ul></details>
+<h5>自测</h5>
+<ol><li>热带现代主义的核心特征？</li><li>Bawa 的建筑如何处理与景观的关系？</li><li>Bawa 的影响通过哪些建筑师传到度假酒店？</li></ol>
+<details class="ans"><summary>参考答案</summary><ol><li>现代空间组织 + 适应热带气候的做法（出檐、通风、遮阳、庭院、廊道）。</li><li>建筑服从地形，室内外模糊，借景与框景。</li><li>Kerry Hill 等在亚洲工作的建筑师。</li></ol></details>
+</details>
+
+<details class="lz"><summary><span class="n">W11</span>Aman 体系</summary><h5>本周案例（含图纸索引）</h5><p><a href="library/hotels/amanpuri.html">普吉岛安缦普瑞 Amanpuri</a>（图纸约 0 张，照片约 50 张）；<a href="library/hotels/amanusa.html">巴厘岛安缦努沙（Amanusa） Amanusa, Bali</a>（图纸约 0 张，照片约 96 张）；<a href="library/hotels/amangiri.html">犹他安缦吉瑞 Amangiri</a>（图纸约 1 张，照片约 64 张）；<a href="library/hotels/amanfayun.html">杭州法云安缦 Amanfayun, Hangzhou</a>（图纸约 0 张，照片约 91 张）</p>
+<h5>本周目标</h5><p>比较 Aman 三位主要设计师的语言差异。</p>
+<h5>讲义</h5>
+<p><strong>1. 共同点。</strong>小规模、强调私密和安静、与当地文化和景观紧密结合、材料克制、服务隐形。</p>
+<p><strong>2. 三位设计师的差异。</strong></p>
+<ul><li><strong>Ed Tuttle</strong>：庄重、对称、强轴线，常把当地神庙或宫殿形式转译成酒店。Amanpuri 的泰式亭阁、Amanjiwo 呼应婆罗浮屠的圆形中心建筑、Amanjena 的摩洛哥水院。</li>
+<li><strong>Kerry Hill</strong>：理性、精确、关注材料与光影。木构、石材、简洁的几何。Aman Tokyo 的日式现代、Amanemu 的温泉村落、Amankora 的不丹夯土与木。</li>
+<li><strong>Jean-Michel Gathy</strong>：戏剧化、大尺度水景、强烈的序列感。Amanyara、Aman New York。</li></ul>
+<p><strong>3. 一个例外：Amangiri。</strong>由 Marwan Al-Sayed、Wendell Burnette、Rick Joy 设计，位于美国犹他沙漠。混凝土建筑与巨石和峡谷融为一体，是 Aman 在亚洲以外最重要的作品之一。</p>
+<h5>练习</h5><p>选 Amanpuri（Tuttle）、Amanusa 或 Aman Tokyo（Hill）、Amanyara（Gathy）各一个，用第 9 节模板做卡片，并写一段 500 字的比较。</p>
+<details class="ans"><summary>评分要点</summary><ul><li>比较集中在总图组织、到达序列、客房、材料四个方面</li><li>能用具体空间说明风格差异，而不是只用形容词</li><li>指出它们的共同点</li></ul></details>
+<h5>自测</h5>
+<ol><li>第一家 Aman 是哪家，谁设计？</li><li>Kerry Hill 的设计语言有哪些特点？</li><li>Amangiri 的设计师是谁？</li></ol>
+<details class="ans"><summary>参考答案</summary><ol><li>Amanpuri（1988），Ed Tuttle。</li><li>理性、精确、重视材料、光影和简洁几何，常用木构和石材。</li><li>Marwan Al-Sayed、Wendell Burnette、Rick Joy。</li></ol></details>
+</details>
+
+<details class="lz"><summary><span class="n">W12</span>当代度假与城市精品</summary><h5>本周案例（含图纸索引）</h5><p><a href="library/hotels/fogo-island-inn.html">福戈岛旅馆 Fogo Island Inn</a>（图纸约 8 张，照片约 23 张）；<a href="library/hotels/alila-yangshuo.html">阳朔糖舍 Alila Yangshuo</a>（图纸约 19 张，照片约 120 张）；<a href="library/hotels/upper-house.html">香港奕居 The Upper House The Upper House Hong Kong</a>（图纸约 0 张，照片约 21 张）；<a href="library/hotels/shinta-mani-wild.html">柬埔寨 Shinta Mani Wild 丛林帐篷营地 Shinta Mani Wild – Bensley Collection</a>（图纸约 4 张，照片约 68 张）</p>
+<h5>本周目标</h5><p>扩展视野，理解在地性在不同语境下的不同表达。</p>
+<h5>讲义</h5>
+<ul><li><strong>The Chedi Muscat</strong>：传统比例 + 现代极简 + 水的反射，展示中东语境下的"安静奢华"。</li>
+<li><strong>Fogo Island Inn</strong>：建在加拿大偏远小岛上，由社会企业运营，家具由当地匠人制作，酒店收益回馈社区。在地性不只是材料，还包括经济和社区。</li>
+<li><strong>Alila Yangshuo</strong>：直向建筑把老糖厂改造成酒店，保留工业遗存，新建部分用当地材料和克制的体量回应喀斯特山水。</li>
+<li><strong>The Upper House</strong>：城市精品酒店。取消传统大堂和前台，强调私密、安静和居家感。</li></ul>
+<p>思考：同样是"在地性"，在沙漠、海岛、乡村和城市中分别表现为什么？</p>
+<h5>练习</h5><p>完成 6 张案例卡片（本周 4 个 + 上周 2 个以上），并做一张对比表：规模、房价、设计手法、在地性的体现方式。</p>
+<details class="ans"><summary>评分要点</summary><ul><li>卡片字段统一，平面图齐全</li><li>能指出在地性的不同层次：材料、形式、工艺、社区经济</li></ul></details>
+<h5>自测</h5>
+<ol><li>Fogo Island Inn 的在地性体现在哪几个层面？</li><li>Alila Yangshuo 属于哪类项目？</li><li>The Upper House 在到达方式上有什么创新？</li></ol>
+<details class="ans"><summary>参考答案</summary><ol><li>建筑形态、当地工艺家具、社区经济（收益回馈）。</li><li>工业遗产改造。</li><li>不设传统大堂前台，客人直接到房间办理入住。</li></ol></details>
+<p class="note">阶段三小结作业：6 张案例卡片 + 对比表。</p>
+</details>
+
+<h3>阶段四 · 设计流程与落地</h3>
+
+<details class="lz"><summary><span class="n">W13</span>设计阶段与交付物</summary><h5>本周案例（含图纸索引）</h5><p><a href="library/hotels/aman-new-york.html">纽约安缦 Aman New York</a>（图纸约 3 张，照片约 48 张）；<a href="library/hotels/park-hyatt-tokyo.html">东京柏悦酒店 Park Hyatt Tokyo</a>（图纸约 0 张，照片约 44 张）；<a href="library/hotels/the-datai-langkawi.html">兰卡威达泰度假村 The Datai Langkawi</a>（图纸约 15 张，照片约 109 张）</p>
+<h5>本周目标</h5><p>熟悉从可研到施工配合的每个阶段，能排出一份设计进度表。</p>
+<h5>讲义</h5>
+<p><strong>1. 阶段划分。</strong>见第 5 节表格。核心是：每个阶段结束时都有"冻结"——业主和管理公司签字确认，下一阶段在此基础上深化。越往后改动，代价越大。</p>
+<p><strong>2. 管理公司审图。</strong>技术服务部门通常在概念、方案、扩初、施工图各阶段审图，并提出意见清单。设计方要逐条回复，未通过的问题会阻碍开业验收。</p>
+<p><strong>3. 设计协调。</strong>酒店项目专业多：建筑、结构、机电、室内、景观、灯光、厨房、声学、标识、艺术品。室内设计常常是"总协调者"，需要把吊顶里的风口、喷淋、灯具、检修口统一排布。</p>
+<p><strong>4. 时间。</strong>一个中大型新建酒店从概念到开业常常需要数年 <span class="warn">◐</span>。设计周期中常被低估的是：FF&amp;E 打样和生产周期、样板间整改时间、开业前的陈设和艺术品安装。</p>
+<h5>练习</h5><p>为一个 200 间客房的新建酒店排设计进度表（甘特图），标出每个阶段的品牌审图节点和样板间节点。</p>
+<details class="ans"><summary>评分要点</summary><ul><li>阶段顺序正确，有审图和冻结节点</li><li>FF&amp;E 采购提前启动，与施工并行</li><li>样板间在客房大面积施工之前</li></ul></details>
+<h5>自测</h5>
+<ol><li>为什么每个阶段结束需要冻结？</li><li>哪个专业常承担吊顶综合协调？</li><li>设计周期中常被低估的三项？</li></ol>
+<details class="ans"><summary>参考答案</summary><ol><li>防止反复修改，越往后改动成本越高。</li><li>室内设计。</li><li>FF&amp;E 打样与生产、样板间整改、开业前陈设与艺术品安装。</li></ol></details>
+</details>
+
+<details class="lz"><summary><span class="n">W14</span>采购、样板间与开业</summary><h5>本周案例（含图纸索引）</h5><p><a href="library/hotels/hotel-puerta-america.html">马德里美洲之门酒店（Silken Puerta América） Hotel Silken Puerta América, Madrid</a>（图纸约 2 张，照片约 140 张）；<a href="library/hotels/conservatorium-amsterdam.html">阿姆斯特丹音乐学院酒店 Conservatorium Hotel Conservatorium Hotel Amsterdam</a>（图纸约 15 张，照片约 71 张）</p>
+<h5>本周目标</h5><p>理解设计如何最终落地成客人看到的房间。</p>
+<h5>讲义</h5>
+<p><strong>1. FF&amp;E 与 OS&amp;E。</strong>FF&amp;E 由设计方出规范，采购代理或业主招标采购；OS&amp;E（布草、餐具、客用品）通常由管理公司提出清单。两者都要提前排期，尤其是定制家具和进口灯具。</p>
+<p><strong>2. 样板间。</strong>在大面积施工前，按 1:1 建造一到两间客房，所有材料、家具、灯具、电器都是真的。业主、管理公司、设计方一起验收，找出问题后整改，再推广到全部客房。这是避免"几百间房一起出错"的关键。</p>
+<p><strong>3. 开业前筹备。</strong>运营团队提前进场，做功能测试、员工培训、试住。设计方要配合陈设、艺术品、标识的最后安装，处理大量现场小问题。</p>
+<h5>练习</h5><p>写一份样板间检查清单。先自己写，再对照第 10 节的 48 项清单补充。</p>
+<details class="ans"><summary>评分要点</summary><ul><li>覆盖客人体验、清洁维护、安全、声学、电气、无障碍</li><li>每项都可以现场检查（可测量或可判断）</li></ul></details>
+<h5>自测</h5>
+<ol><li>FF&amp;E 和 OS&amp;E 的区别？</li><li>样板间的作用？</li><li>开业前筹备期设计方要做什么？</li></ol>
+<details class="ans"><summary>参考答案</summary><ol><li>FF&amp;E 是家具、固定装置与设备；OS&amp;E 是运营用品，如布草、餐具、客用品。</li><li>在批量施工前用 1:1 实物验证设计，发现并修正问题。</li><li>配合陈设、艺术品、标识安装，处理现场问题。</li></ol></details>
+</details>
+
+<h3>阶段五 · 毕业设计</h3>
+<details class="lz"><summary><span class="n">W15–16</span>毕业设计：60–80 间客房的精品度假酒店</summary><h5>本周案例（含图纸索引）</h5><p><a href="library/hotels/tsingpu-yangzhou.html">扬州青普瘦西湖文化行馆 Tsingpu Yangzhou Retreat</a>（图纸约 15 张，照片约 52 张）；<a href="library/hotels/juvet-landscape-hotel.html">挪威尤韦特景观酒店 Juvet Landscape Hotel</a>（图纸约 13 张，照片约 92 张）；<a href="library/hotels/shinta-mani-wild.html">柬埔寨 Shinta Mani Wild 丛林帐篷营地 Shinta Mani Wild – Bensley Collection</a>（图纸约 4 张，照片约 68 张）</p>
+<p>任务书、交付清单和评分表见第 10 节工具包。建议安排：</p>
+<ul><li>第 15 周前半：选址、定位、面积表、总平面草图</li><li>第 15 周后半：到达序列、客房与别墅平面</li><li>第 16 周前半：公区平面、后场流线、材料板</li><li>第 16 周后半：整理成果，用评分表自评，并用第 9 节模板分析自己的方案</li></ul>
+</details>
+</section>
+
+<style>.ref td:nth-child(2){white-space:nowrap;}</style>
+<section class="s">
+<h2>4 关键尺度与指标 <span class="warn" style="font-size:14px;">◐ 参考区间</span></h2>
+<p class="lead">以下为行业常见参考区间，不同品牌、地区和年代差异很大。实际项目以管理公司的品牌标准为准。</p>
+<div class="tw"><table class="ref">
+<tr><th>指标</th><th>常见区间</th><th>说明</th></tr>
+<tr><td>标准客房净面积：经济 / 中档</td><td>18–24 / 25–32 ㎡</td><td>含卫生间</td></tr>
+<tr><td>标准客房净面积：高端全服务</td><td>32–45 ㎡</td><td>卫生间常为干湿分离</td></tr>
+<tr><td>标准客房净面积：奢华 / 五星</td><td>约 36–44 ㎡</td><td>教材口径：Lawson 1995 约 36、Rutes 2001 约 39、Ronstedt 2014 约 36；HVS 高端原型约 44。Aman 等个案远大于此，不能当通用区间</td></tr>
+<tr><td>度假别墅</td><td>100 ㎡ 以上</td><td>常含私人泳池与庭院</td></tr>
+<tr><td>客房开间</td><td>约 3.2 m（二星）到 4.4 m（五星）；HVS：约 3.66 / 3.96 / 4.57 m</td><td>决定柱网，通常两间客房对一个柱跨（Ronstedt & Frey《Hotel Buildings》；HVS）</td></tr>
+<tr><td>客房层层高</td><td>约 3.0–3.4 m</td><td>受吊顶、管线和净高要求影响</td></tr>
+<tr><td>每间分摊建筑面积</td><td>精选服务约 45–60 ㎡；高档商务约 62 ㎡；会议酒店约 79 ㎡；奢华度假约 97 ㎡；五星约 90–110 ㎡</td><td>公区越多、房间越大，数值越高（Lawson、Rutes、Ronstedt 的数据，部分为转引，◐ 宜对照原书）</td></tr>
+<tr><td>客房区占总面积</td><td>约 60–76%</td><td>Penner 2004：城市商务 76%、度假 70%、会议 65%；某全服务品牌原型约 60%</td></tr>
+<tr><td>宴会厅净高 <span class="warn">◐</span></td><td>没找到通用标准</td><td>只查到一个 HVS 高端原型吊顶约 5.5 m；大型宴会厅通常更高，以品牌标准为准</td></tr>
+<tr><td>餐厅每座面积</td><td>净面积约 1.1–1.9 ㎡；毛面积约 2.0–2.8 ㎡</td><td>要注明口径；毛面积为某品牌 2013 年设计标准的数据</td></tr>
+<tr><td>客房照明色温</td><td>一般照明 2700–3000K；梳妆镜 3000–3500K</td><td>据行业杂志 LODGING</td></tr>
+<tr><td>中国标准</td><td>四、五星酒店 70% 客房不小于 20 ㎡（不含卫生间）</td><td>GB/T 14308—2010</td></tr>
+</table></div>
+</section>
+
+<section class="s">
+<h2>5 设计流程</h2>
+<div class="tw"><table>
+<tr><th>阶段</th><th>主要工作</th><th>关键交付物</th></tr>
+<tr><td>0 可行性研究</td><td>市场研究、定位、财务测算、选择管理公司</td><td>可研报告、面积表初稿</td></tr>
+<tr><td>1 概念设计</td><td>故事与定位、总图与体量、室内概念</td><td>概念册、情绪板、总图</td></tr>
+<tr><td>2 方案设计 SD</td><td>平面、剖面、立面；标准客房方案</td><td>方案图、面积复核、品牌首次审图</td></tr>
+<tr><td>3 扩初设计 DD</td><td>各专业协调；材料、灯具、家具选型</td><td>扩初图、FF&amp;E 初版规范、造价估算</td></tr>
+<tr><td>4 施工图 CD</td><td>全套施工图与规范</td><td>施工图、FF&amp;E 规范书、品牌最终审图</td></tr>
+<tr><td>5 招标与采购</td><td>施工与 FF&amp;E 招标、打样</td><td>招标文件、样品确认</td></tr>
+<tr><td>6 样板间</td><td>1:1 建造并验收</td><td>样板间整改清单</td></tr>
+<tr><td>7 施工配合</td><td>现场答疑、变更、验收</td><td>变更单、竣工图</td></tr>
+<tr><td>8 开业筹备</td><td>OS&amp;E 到位、陈设、艺术品、标识</td><td>开业验收清单</td></tr>
+</table></div>
+<p class="lead" style="margin-top:10px;">一个项目通常涉及：建筑、室内、景观、灯光、餐饮厨房顾问、声学、标识、艺术品顾问、FF&amp;E 采购代理，以及管理公司的技术服务部门。</p>
+</section>
+
+<style>.ppl .card h4 small{color:var(--muted);font-weight:400;font-size:13px;}</style>
+<section class="s ppl">
+<h2>6 设计师与设计公司资料库</h2>
+
+<h3>A. 奢华度假酒店的奠基者</h3>
+<div class="grid">
+<div class="card"><h4>Geoffrey Bawa <small>斯里兰卡 · 1919–2003</small> <span class="ok">✓</span></h4><p>"热带现代主义"代表人物。建筑消融在景观中，开敞廊道、庭院、借景。对 Aman 和 Kerry Hill 一代影响深远。</p><ul><li>Bentota Beach Hotel（1969）</li><li>Heritance Kandalama（1994）</li><li>Jetwing Lighthouse, Galle（1997）</li><li>Lunuganga 庄园（个人作品）</li></ul></div>
+<div class="card"><h4>Ed Tuttle <small>美国 · 常驻巴黎 · 1945–2017</small> <span class="ok">✓</span></h4><p>设计了第一家 Aman。风格是庄重的对称、强烈的轴线、当地神庙与宫殿的转译。</p><ul><li>Amanpuri（1988）、Amankila（1992）</li><li>Amanjiwo（1997）、Amanjena（2000）</li><li>Amanzoe（2012）</li><li>Park Hyatt Paris-Vendôme（2002）</li></ul></div>
+<div class="card"><h4>Kerry Hill <small>澳大利亚 · 事务所在新加坡/珀斯 · 1943–2018</small> <span class="ok">✓</span></h4><p>以精确的木构、石材、光影和克制的尺度著称，Aman 最重要的建筑师之一。</p><ul><li>The Datai Langkawi（1993）</li><li>Amanusa（1992）、Amanwella、Amankora</li><li>Aman Tokyo（2014）、Amanemu（2016）</li><li>Amanyangyun（2018）、Aman Kyoto（2019）</li></ul></div>
+<div class="card"><h4>Jean-Michel Gathy <small>比利时 · Denniston（吉隆坡）</small> <span class="ok">✓</span></h4><p>擅长宏大的水景、轴线和戏剧化的空间序列。The Chedi Muscat 的设计者。</p><ul><li>The Chedi Muscat（2003）</li><li>One&amp;Only Reethi Rah、Amanyara</li><li>The Chedi Andermatt、Cheval Blanc Randheli</li><li>Aman New York（2022）</li></ul></div>
+<div class="card"><h4>Peter Muller <small>澳大利亚</small> <span class="ok">✓</span></h4><p>巴厘岛度假酒店的先驱，把巴厘村落格局用于酒店。</p><ul><li>The Oberoi Bali（1970 年代）</li><li>Amandari（1989）</li></ul></div>
+<div class="card"><h4>Jaya Ibrahim <small>印度尼西亚 · Jaya Associates · 1948–2015</small> <span class="ok">✓</span></h4><p>擅长亚洲传统建筑的修复与室内转译，尺度安静、细节考究。</p><ul><li>Aman Summer Palace 北京（2008）</li><li>Amanfayun 杭州（2010）</li><li>Rosewood Dharmawangsa 雅加达（1997）</li><li>The Setai Miami Beach（2004）</li><li>The Chedi Muscat（2003）<span class="warn">◐ 维基百科列入，酒店方资料只提 Gathy</span></li><li>The Nam Hai 会安（2006）、Capella Singapore（2009）</li></ul><p style="font-size:13px;color:var(--muted);">以上清单据维基百科，多为与建筑师合作的室内设计。</p></div>
+</div>
+
+<h3>B. 你提到的 John Pawson</h3>
+<div class="card"><h4>John Pawson <small>英国 · 1949–</small></h4><p>极简主义建筑师，著作《Minimum》（1996）。代表作有 Calvin Klein 纽约旗舰店、捷克 Nový Dvůr 修道院、伦敦设计博物馆改造（2016）。</p><p><strong>酒店相关作品</strong>：马德里 Hotel Puerta America（2005，参与楼层之一）；与 Ian Schrager 合作 EDITION 酒店；特拉维夫的 The Jaffa 酒店（含历史礼拜堂改造）；纽约 Gramercy Park Hotel 公寓。<span class="ok">✓</span>（据 Hospitality Design 杂志的 Pawson 专访）</p><p><strong>与 Aman 的关系</strong>：我查到的资料里没有 Pawson 设计 Aman 酒店的记录。Aman 的主要设计师是上面的 Tuttle、Hill、Gathy、Ibrahim 等人。Pawson 的极简与 Aman 的克制常被放在一起比较，但这是风格相似，不是合作关系。如果你在某处看到 Pawson 与 Aman 的具体项目，告诉我名字，我再核对。</p></div>
+
+<h3>C. 国际酒店室内设计公司</h3>
+<div class="grid">
+<div class="card"><h4>HBA（Hirsch Bedner Associates）<span class="ok">✓</span></h4><p>1965 年创立于洛杉矶，全球规模最大的酒店室内设计公司之一，覆盖各大国际品牌。学习"品牌化酒店"标准做法的好对象。</p></div>
+<div class="card"><h4>Wilson Associates <span class="ok">✓</span></h4><p>创立于美国达拉斯，大型综合酒店室内设计公司，作品遍布中东与亚洲。</p></div>
+<div class="card"><h4>Yabu Pushelberg <span class="ok">✓</span></h4><p>1980 年创立于多伦多。代表作 Park Hyatt New York；EDITION 品牌的 Waikiki、London、Miami Beach、Times Square、Jeddah 等店。</p></div>
+<div class="card"><h4>tonychi studio（Tony Chi）<span class="ok">✓</span></h4><p>纽约。以"居家感"的奢华著称。Rosewood Hong Kong、Andaz Tokyo、Park Hyatt Shanghai（上海环球金融中心 79–93 层）。</p></div>
+<div class="card"><h4>AFSO（André Fu）<span class="ok">✓</span></h4><p>香港。The Upper House（2009）是城市精品酒店的标杆。</p></div>
+<div class="card"><h4>Bensley（Bill Bensley）<span class="ok">✓</span></h4><p>曼谷 / 巴厘。叙事性极强、景观与建筑一体。Shinta Mani Wild、Capella Hanoi、InterContinental Danang Sun Peninsula。</p></div>
+<div class="card"><h4>Piero Lissoni <span class="ok">✓</span></h4><p>米兰。Conservatorium Hotel Amsterdam（2012）。</p></div>
+<div class="card"><h4>Antonio Citterio Patricia Viel <span class="ok">✓</span></h4><p>米兰。Bulgari Hotels 系列（米兰 2004 起）。</p></div>
+<div class="card"><h4>Philippe Starck × Ian Schrager <span class="ok">✓</span></h4><p>"生活方式酒店"的开创者：Royalton（1988）、Paramount、Delano Miami（1995）。</p></div>
+<div class="card"><h4>Andrée Putman <span class="ok">✓</span></h4><p>Morgans Hotel 纽约（1984），通常被视为第一家"精品酒店"。</p></div>
+</div>
+
+<h3>D. 建筑师的代表性酒店作品</h3>
+<div class="grid">
+<div class="card"><h4>隈研吾 Kengo Kuma <span class="ok">✓</span></h4><p>The Opposite House 北京瑜舍（2008，已于 2024 年停业）；东京的两家 EDITION（与 Ian Schrager 合作）。</p></div>
+<div class="card"><h4>东利惠 Rie Azuma <span class="ok">✓</span></h4><p>虹夕诺雅系列：轻井泽、京都、东京（2016）。</p></div>
+<div class="card"><h4>安藤忠雄 Tadao Ando <span class="ok">✓</span></h4><p>Benesse House 直岛（1992），美术馆与酒店合一。</p></div>
+<div class="card"><h4>Peter Zumthor <span class="ok">✓</span></h4><p>瓦尔斯温泉浴场（1996），属于酒店 7132 的一部分。</p></div>
+<div class="card"><h4>如恩 Neri&amp;Hu <span class="ok">✓</span></h4><p>上海水舍 The Waterhouse at South Bund（2010）、扬州 Tsingpu 青普。</p></div>
+<div class="card"><h4>直向建筑 Vector Architects（董功）<span class="ok">✓</span></h4><p>阳朔 Alila（2017），老糖厂改造。</p></div>
+<div class="card"><h4>Todd Saunders <span class="ok">✓</span></h4><p>Fogo Island Inn，加拿大纽芬兰（2013）。</p></div>
+<div class="card"><h4>Jensen &amp; Skodvin <span class="ok">✓</span></h4><p>Juvet Landscape Hotel，挪威（2010）。</p></div>
+<div class="card"><h4>郑中设计 CCD <span class="ok">✓</span></h4><p>中国本土规模最大的酒店室内设计公司之一（成立年份有 1994 与 2001 两种说法）。项目包括北京前门文华东方、上海前滩华尔道夫（室内）、上海外滩丽晶。</p></div>
+</div>
+</section>
+
+<section class="s">
+<h2>7 Aman 项目与设计师对照</h2>
+<p class="lead">Aman 由 Adrian Zecha 于 1988 年创立，第一家是 Amanpuri。下表帮助你按设计师归类研究。</p>
+<div class="tw"><table>
+<tr><th>项目</th><th>地点</th><th>开业</th><th>设计师</th></tr>
+<tr><td>Amanpuri</td><td>泰国普吉</td><td>1988</td><td>Ed Tuttle</td></tr>
+<tr><td>Amandari</td><td>印尼巴厘</td><td>1989</td><td>Peter Muller</td></tr>
+<tr><td>Amankila</td><td>印尼巴厘</td><td>1992</td><td>Ed Tuttle</td></tr>
+<tr><td>Amanusa</td><td>印尼巴厘</td><td>1992</td><td>Kerry Hill</td></tr>
+<tr><td>Amanjiwo</td><td>印尼爪哇</td><td>1997</td><td>Ed Tuttle</td></tr>
+<tr><td>Amanjena</td><td>摩洛哥马拉喀什</td><td>2000</td><td>Ed Tuttle</td></tr>
+<tr><td>Amankora</td><td>不丹</td><td>2004 起</td><td>Kerry Hill</td></tr>
+<tr><td>Amanwella</td><td>斯里兰卡</td><td>2005</td><td>Kerry Hill</td></tr>
+<tr><td>Amanyara</td><td>特克斯和凯科斯</td><td>2006</td><td>Jean-Michel Gathy</td></tr>
+<tr><td>Aman Summer Palace</td><td>北京</td><td>2008</td><td>Jaya Ibrahim</td></tr>
+<tr><td>Amangiri</td><td>美国犹他</td><td>2009</td><td>Marwan Al-Sayed、Wendell Burnette、Rick Joy</td></tr>
+<tr><td>Amanfayun</td><td>杭州</td><td>2010</td><td>Jaya Ibrahim</td></tr>
+<tr><td>Amanzoe</td><td>希腊</td><td>2012</td><td>Ed Tuttle</td></tr>
+<tr><td>Aman Tokyo</td><td>东京</td><td>2014</td><td>Kerry Hill</td></tr>
+<tr><td>Amanemu</td><td>日本三重</td><td>2016</td><td>Kerry Hill</td></tr>
+<tr><td>Amanyangyun</td><td>上海</td><td>2018</td><td>Kerry Hill</td></tr>
+<tr><td>Aman Kyoto</td><td>京都</td><td>2019</td><td>Kerry Hill Architects</td></tr>
+<tr><td>Aman New York</td><td>纽约</td><td>2022</td><td>Jean-Michel Gathy（Denniston）</td></tr>
+</table></div>
+</section>
+
+<section class="s">
+<h2>8 经典案例库</h2>
+<p class="lead">每个案例注明"重点看什么"。建议按顺序研究。</p>
+<div class="grid">
+<div class="card"><span class="tag">度假</span><h4>The Chedi Muscat · 阿曼 · 2003</h4><p>建筑：Jean-Michel Gathy；运营：GHM；约 158 间客房，主泳池 Long Pool 长 103 米。室内是否有 Jaya Ibrahim 参与 <span class="warn">◐</span>：维基百科列入，酒店方资料只提 Gathy。</p><p>重点看：Gathy 团队先研究阿曼的城堡与村落，以传统比例作为全部设计的依据；对称、有限材料的反复使用；水池像镜子一样映出拱廊、树和天空；整齐的棕榈林与修剪绿篱形成节奏，没有鲜艳色彩与繁复装饰（据 GHM 对 Gathy 的访谈）。</p></div>
+<div class="card"><span class="tag">度假</span><h4>Amanpuri · 普吉 · 1988</h4><p>设计：Ed Tuttle。</p><p>重点看：泰式亭阁的模数化；客房分散在椰林坡地中；入口大台阶的仪式感。奢华度假酒店的原型。</p></div>
+<div class="card"><span class="tag">度假</span><h4>Amangiri · 美国犹他 · 2009</h4><p>重点看：建筑与沙漠岩体的关系；混凝土骨料取自当地砂石的色调；如何用一条中轴把客房、泳池和巨石组织在一起。</p></div>
+<div class="card"><span class="tag">城市</span><h4>Aman Tokyo · 2014</h4><p>设计：Kerry Hill。</p><p>重点看：高层顶部的空中大堂；和纸、石材、木材的日式转译；超大客房的平面组织。</p></div>
+<div class="card"><span class="tag">在地</span><h4>Heritance Kandalama · 斯里兰卡 · 1994</h4><p>设计：Geoffrey Bawa。</p><p>重点看：建筑贴着岩壁，屋顶被植物覆盖；漫长的走廊序列；酒店与水库景观的关系。</p></div>
+<div class="card"><span class="tag">城市</span><h4>Park Hyatt Tokyo · 1994</h4><p>建筑：丹下健三；原始室内：John Morford。2024–2025 年翻新由 Studio Jouin Manku 设计，2025 年 12 月重开。</p><p>重点看：位于高层顶部的酒店如何营造"住宅感"；公区与图书馆式空间。</p></div>
+<div class="card"><span class="tag">精品</span><h4>Morgans Hotel · 纽约 · 1984</h4><p>室内：Andrée Putman。</p><p>重点看：精品酒店概念的起点；小空间、强风格、设计即品牌。</p></div>
+<div class="card"><span class="tag">城市</span><h4>The Upper House · 香港 · 2009</h4><p>室内：André Fu。</p><p>重点看：没有传统大堂的到达方式；安静的材料与木作；城市精品酒店的服务模式。</p></div>
+<div class="card"><span class="tag">改造</span><h4>Alila Yangshuo · 阳朔 · 2017</h4><p>建筑：直向建筑。</p><p>重点看：工业遗产改造；新旧建筑的对话；喀斯特景观中的体量控制。</p></div>
+<div class="card"><span class="tag">在地</span><h4>Fogo Island Inn · 加拿大 · 2013</h4><p>建筑：Todd Saunders。</p><p>重点看：社会企业模式；当地工艺做家具；极端气候下的建筑形态。</p></div>
+<div class="card"><span class="tag">日式</span><h4>虹夕诺雅 京都 / 东京</h4><p>设计：东利惠。</p><p>重点看：旅馆（Ryokan）模式的当代化；东京的"塔楼旅馆"如何在城市中实现和室体验。</p></div>
+<div class="card"><span class="tag">体验</span><h4>Benesse House · 直岛 · 1992</h4><p>设计：安藤忠雄。</p><p>重点看：艺术、酒店、自然一体化；酒店作为目的地本身。</p></div>
+</div>
+</section>
+
+<section class="s">
+<h2>9 案例分析模板</h2>
+<p class="lead">每个案例做一张卡片，字段统一，方便对比。</p>
+<div class="grid">
+<div class="card"><h4>基本信息</h4><ul><li>名称、地点、开业年份</li><li>业主、管理公司、品牌</li><li>建筑、室内、景观、灯光设计方</li><li>客房数、别墅数、占地、建筑面积</li></ul></div>
+<div class="card"><h4>定位与商业</h4><ul><li>目标客群、房价区间</li><li>主要收入来源（客房 / 餐饮 / 会议 / SPA）</li><li>与竞品的差异</li></ul></div>
+<div class="card"><h4>空间分析（必须画图）</h4><ul><li>总平面：轴线、分区、地形处理</li><li>到达序列：从道路到客房的 8–10 个节点</li><li>标准客房：开间、进深、卫生间布局</li><li>后场：服务流线如何隐藏</li></ul></div>
+<div class="card"><h4>设计语言</h4><ul><li>材料、色彩、工艺的来源</li><li>光线与水景的使用</li><li>在地性体现在哪里</li><li>一句话总结它的设计思想</li></ul></div>
+</div>
+</section>
+
+<section class="s">
+<h2>10 工具包</h2>
+
+<h3>10.1 面积表示例：200 间高端全服务城市酒店</h3>
+<p class="lead">教学示例，数字为假设，用于练习对照，不是任何品牌的标准。</p>
+<div class="tw"><table>
+<tr><th>区域</th><th>计算</th><th>面积（㎡）</th></tr>
+<tr><td>标准客房（180 间）</td><td>180 × 38</td><td>6,840</td></tr>
+<tr><td>套房（20 间，按 1 key 计）</td><td>20 × 76</td><td>1,520</td></tr>
+<tr><td><strong>客房净面积小计</strong></td><td></td><td><strong>8,360</strong></td></tr>
+<tr><td>客房层走廊、核心筒、服务间</td><td>净面积 × 0.35</td><td>2,930</td></tr>
+<tr><td><strong>客房区合计</strong></td><td></td><td><strong>11,290</strong></td></tr>
+<tr><td>大堂、前台、大堂吧</td><td></td><td>650</td></tr>
+<tr><td>全日餐厅（180 座）</td><td>180 × 1.8</td><td>320</td></tr>
+<tr><td>特色餐厅（80 座）</td><td>80 × 2.0</td><td>160</td></tr>
+<tr><td>行政酒廊</td><td></td><td>150</td></tr>
+<tr><td>宴会厅 + 前厅 + 会议室 + 家具储藏</td><td>600 + 250 + 300 + 100</td><td>1,250</td></tr>
+<tr><td>健身、泳池、SPA</td><td></td><td>900</td></tr>
+<tr><td>公共卫生间、公区交通</td><td></td><td>400</td></tr>
+<tr><td><strong>公共区合计</strong></td><td></td><td><strong>3,830</strong></td></tr>
+<tr><td>厨房与备餐</td><td></td><td>600</td></tr>
+<tr><td>员工区（更衣、餐厅、培训）</td><td></td><td>500</td></tr>
+<tr><td>卸货、收货、仓库、布草</td><td></td><td>700</td></tr>
+<tr><td>行政办公、工程、保安</td><td></td><td>400</td></tr>
+<tr><td><strong>后场区合计</strong></td><td></td><td><strong>2,200</strong></td></tr>
+<tr><td><strong>机电设备</strong></td><td></td><td><strong>1,000</strong></td></tr>
+<tr><td><strong>总建筑面积（不含车库）</strong></td><td></td><td><strong>18,320</strong></td></tr>
+<tr><td>每间分摊面积</td><td>18,320 ÷ 200</td><td>约 92</td></tr>
+<tr><td>客房区占比</td><td>11,290 ÷ 18,320</td><td>约 62%</td></tr>
+</table></div>
+
+<h3>10.2 样板间检查清单（48 项）</h3>
+<div class="grid">
+<div class="card"><h4>入口与走廊</h4><ol><li>房号清晰，夜间可读</li><li>门锁、猫眼、门铃、请勿打扰功能正常</li><li>入户门关闭无撞击声，门缝隔音</li><li>入口有灯光，取电或感应正常</li><li>衣柜门开启不碰入口门</li><li>行李架尺寸放得下大号行李箱</li></ol></div>
+<div class="card"><h4>卧室</h4><ol start="7"><li>床两侧通道宽度足够</li><li>床头板稳固，无尖角</li><li>床头有阅读灯和总控开关</li><li>床头有插座和 USB / 充电</li><li>书桌高度与椅子匹配</li><li>书桌有插座，线不外露</li><li>电视观看角度从床和沙发都合适</li><li>窗帘遮光完全，无漏光缝</li><li>纱帘与遮光帘可分别控制</li><li>迷你吧冰箱运行安静</li><li>保险箱能放下笔记本电脑</li><li>空调出风不直吹床头</li></ol></div>
+<div class="card"><h4>卫生间</h4><ol start="19"><li>淋浴无积水，排水坡度正确</li><li>淋浴水温稳定，开关容易理解</li><li>挡水条有效，地面防滑</li><li>镜子防雾</li><li>化妆镜与灯光无阴影</li><li>台面放得下洗漱用品</li><li>毛巾架位置顺手</li><li>马桶区通风，有纸巾架和扶手位</li><li>浴缸进出安全，有扶手</li><li>卫生间门锁与隐私（磨砂、窗帘）</li><li>吹风机、插座离水源安全距离</li></ol></div>
+<div class="card"><h4>灯光与电气</h4><ol start="30"><li>各灯光场景按设计实现</li><li>开关标识清楚、位置符合直觉</li><li>夜灯亮度合适，不刺眼</li><li>色温统一</li><li>无可见的灯具眩光</li></ol></div>
+<div class="card"><h4>声学</h4><ol start="35"><li>相邻客房之间听不到电视声</li><li>走廊噪音不明显</li><li>空调、冰箱、管道无可闻噪音</li><li>卫生间冲水声不影响同住者</li></ol></div>
+<div class="card"><h4>清洁与维护</h4><ol start="39"><li>床底、家具下方可清洁</li><li>材料耐刮擦、耐清洁剂</li><li>地毯与硬质地面交接平整</li><li>易损部件可单独更换</li><li>检修口位置隐蔽但可达</li></ol></div>
+<div class="card"><h4>安全与无障碍</h4><ol start="44"><li>烟感、喷淋、广播位置符合规范</li><li>疏散图清晰</li><li>家具稳固，不易倾倒</li><li>阳台栏杆高度与安全</li><li>无障碍客房设施（如有）符合规范</li></ol></div>
+</div>
+
+<h3>10.3 毕业设计任务书</h3>
+<div class="card">
+<p><strong>题目：</strong>一个 60–80 间客房的精品度假酒店。</p>
+<p><strong>场地：</strong>自选一块你熟悉的海岸、山地或乡村用地，面积约 3–8 公顷，需能找到地形资料。</p>
+<p><strong>定位：</strong>高端或奢华独立度假酒店，目标客群自定，需说明房价区间。</p>
+<p><strong>功能要求：</strong>客房与别墅（至少 2 种房型）、到达与接待、全日餐厅、特色餐厅或酒吧、泳池、SPA、小型多功能厅（可选）、完整后场。</p>
+<p><strong>交付清单：</strong></p>
+<ol><li>定位说明（1 页）</li><li>面积表</li><li>总平面（1:1000 或 1:500），标出三条流线</li><li>到达序列草图（8–10 张）</li><li>客房与别墅平面（1:50 或 1:100）</li><li>公区平面</li><li>后场功能关系图</li><li>材料板与一张主要空间的效果图或草图</li><li>一页经营假设：ADR、入住率、RevPAR</li></ol>
+</div>
+
+<h3>10.4 毕业设计评分表（100 分）</h3>
+<div class="tw"><table>
+<tr><th>项目</th><th>分值</th><th>标准</th></tr>
+<tr><td>定位与商业逻辑</td><td>15</td><td>定位清晰，面积和配置与定位一致，经营假设合理</td></tr>
+<tr><td>总图与在地性</td><td>20</td><td>回应地形、气候、景观和当地文化</td></tr>
+<tr><td>到达序列</td><td>15</td><td>有节奏、有记忆点，服务流线不干扰</td></tr>
+<tr><td>客房设计</td><td>20</td><td>尺度合理、功能完整、景观与私密兼顾</td></tr>
+<tr><td>公区与后场</td><td>15</td><td>三条流线分离，厨房与餐厅关系合理</td></tr>
+<tr><td>材料与表达</td><td>15</td><td>材料有依据，图纸清晰完整</td></tr>
+</table></div>
+
+<h3>10.5 学习进度表</h3>
+<div class="tw"><table>
+<tr><th>周</th><th>主题</th><th>交付</th></tr>
+<tr><td>1–3</td><td>行业与商业逻辑</td><td>关系图、定位矩阵、《设计如何影响收益》</td></tr>
+<tr><td>4–9</td><td>空间规划与设计</td><td>面积表、泡泡图、客房设计包、公区平面</td></tr>
+<tr><td>10–12</td><td>度假酒店与设计大师</td><td>6 张案例卡片 + 对比表</td></tr>
+<tr><td>13–14</td><td>流程与落地</td><td>设计进度表、样板间清单</td></tr>
+<tr><td>15–16</td><td>毕业设计</td><td>完整设计成果 + 自评</td></tr>
+</table></div>
+</section>
+
+<section class="s">
+<h2>11 权威资料来源</h2>
+<h3>核心教材</h3>
+<div class="tw"><table>
+<tr><th>书名</th><th>作者</th><th>用途</th></tr>
+<tr><td>Hotel Design, Planning, and Development（第 2 版，W. W. Norton 2012，ISBN 9780393733853）</td><td>Richard Penner、Lawrence Adams、Stephani Robson（第 1 版 2001 年由 Walter Rutes 领衔）</td><td>行业公认的酒店规划教材，覆盖类型、面积、流线、客房</td></tr>
+<tr><td>Hotels and Resorts: Planning, Design and Refurbishment（1995，ISBN 0750618612）</td><td>Fred Lawson</td><td>规划与翻新的系统性参考</td></tr>
+<tr><td>Hotel Buildings（2014）</td><td>Michael Ronstedt、Tycho Frey</td><td>按星级给出客房与面积指标，欧洲视角</td></tr>
+<tr><td>Hotel Development（ULI，1996）、Resort Development（ULI，2008）</td><td>Urban Land Institute</td><td>开发与投资角度</td></tr>
+<tr><td>Neufert Architects' Data 第 6 版（Wiley-Blackwell 2023）</td><td>Ernst Neufert</td><td>酒店章节的基础尺度</td></tr>
+<tr><td>Places of Peace: The Aman Story（第 2 版，2022）</td><td>Aman</td><td>Aman 官方出版的品牌与项目史</td></tr>
+<tr><td>Geoffrey Bawa: The Complete Works</td><td>David Robson</td><td>Bawa 作品全集，理解热带现代主义</td></tr>
+<tr><td>Minimum</td><td>John Pawson</td><td>理解极简主义的思维方式</td></tr>
+<tr><td>Kerry Hill: Crafting Modernism（2013）；KHA / Kerry Hill Architects: Works and Projects（Thames &amp; Hudson 2022）</td><td>—</td><td>Kerry Hill 作品专著</td></tr>
+</table></div>
+<h3>行业媒体与奖项</h3>
+<div class="grid">
+<div class="card"><h4>媒体</h4><ul><li>Hospitality Design（HD）杂志</li><li>Sleeper 杂志（酒店设计专业刊物）</li><li>Wallpaper*、Dezeen、ArchDaily、Frame</li></ul></div>
+<div class="card"><h4>奖项（用来找好案例）</h4><ul><li>AHEAD Awards（Sleeper 主办）</li><li>HD Awards（Hospitality Design 杂志主办）</li><li>Gold Key Awards（Boutique Design 主办，BDNY 期间颁奖）</li><li>Aga Khan Award for Architecture（在地性建筑）</li></ul></div>
+<div class="card"><h4>院校与课程</h4><ul><li>eCornell 证书课程 Hotel Planning and Design（康奈尔 Nolan 酒店学院，Stephani Robson 授课，5 门课，约 3 个月），最对口的线上课程</li><li>洛桑酒店管理学院 EHL（偏运营）</li><li>国际集团的品牌标准手册（需通过项目接触）</li></ul></div>
+</div>
+<h3>中文学习建议</h3>
+<div class="card"><ul><li>先读 Penner 等人的《Hotel Design, Planning, and Development》，同时每周看 2 个案例，不要只看图片，要找平面图</li><li>平面图可以在 ArchDaily、Divisare 和设计师官网找到</li><li>有机会就去住，并带着第 9 节的模板记录</li></ul></div>
+<p class="lead" style="margin:24px 0 40px;">标 ◐ 的条目仍需对照官方资料核实。课程节奏可以按你的时间（例如 8 周或 6 个月）调整。</p>
+</section>
+</body>
+</html>

@@ -1,0 +1,118 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>设计参考数据核实</title><style>:root{--bg:#faf8f4;--fg:#1f1d1a;--muted:#6b665e;--line:#e3ddd2;--card:#fff;--accent:#8a6a3b;--ok:#2f6b45;--warn:#9a5b12;}
+@media (prefers-color-scheme: dark){:root{--bg:#171614;--fg:#ece8e1;--muted:#a39d93;--line:#34312c;--card:#201e1b;--accent:#d2b07a;--ok:#7fc69a;--warn:#e2a95c;}}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:-apple-system,"PingFang SC","Noto Sans SC","Microsoft YaHei",sans-serif;line-height:1.75;font-size:16px;}
+.w{max-width:960px;margin:0 auto;padding:24px 16px 60px;} a{color:var(--accent);}
+h1{font-size:28px;line-height:1.3;margin:8px 0;} h2{font-size:19px;margin:28px 0 8px;padding-top:12px;border-top:1px solid var(--line);} h3{font-size:16px;margin:18px 0 6px;}
+.meta,.muted{color:var(--muted);} .nav{font-size:14px;margin-bottom:12px;}
+table{border-collapse:collapse;width:100%;font-size:14.5px;} th,td{border-bottom:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top;}
+th{color:var(--muted);white-space:nowrap;} li{margin:3px 0;word-break:break-word;} td{word-break:break-word;}
+pre{white-space:pre-wrap;word-break:break-word;font-family:inherit;font-size:15px;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:16px;}
+.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px;} .c{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;}
+.c a{font-weight:600;text-decoration:none;} .c p{margin:4px 0 0;font-size:13.5px;color:var(--muted);}
+.pill{display:inline-block;font-size:12px;border:1px solid var(--line);border-radius:999px;padding:0 8px;margin:2px 4px 2px 0;}
+.ok{color:var(--ok);} .warn{color:var(--warn);} .tw{overflow-x:auto;}</style></head><body><div class="w"><p class="nav"><a href="../../index.html">课程主页</a> · <a href="../../library/index.html">资料库目录</a></p><h1>设计参考数据核实</h1><pre># 设计参考数据核实（2026-12-11）
+
+说明：每项先写原有说法，再列来源给出的原始数据和网址。括号里的公制换算或比例是本文件自己算的，来源中没有。不同来源对档次的划分不一样，不能直接一一对应。
+
+关于来源的可靠程度：
+- **HVS Hotel Cost Estimating Guide 2021**：HVS 的造价估算原型酒店假设，是成本测算用的典型值，不是设计标准。
+- **Suga（2021）**：MODUL University Vienna 的 MBA 论文（页眉题为 "Space Efficiency in Hotel Development"），转引了 Lawson、Rutes 等、Penner、Ronstedt &amp; Frey 的原书表格，属于二手转引，建议用原书核对。
+- **Marriott 2013 设计标准**：来自 issuu 上用户上传的文件，不是 Marriott 官方公开的，时效（2013）和真实性只能部分确认。
+
+---
+
+## 1. 标准客房净面积区间
+**原有说法**：经济 18–24 / 中档 25–32 / 高端 32–45 / 奢华 45–70 ㎡
+
+来源数据：
+- **HVS Hotel Cost Estimating Guide 2021**（原型客房，含入口和衣柜）：Economy 12'×19'，303 SF（约 28.1 ㎡）；Midscale 13'×21'6"，370 SF（约 34.4 ㎡）；Upscale 13'×24'，389 SF（约 36.1 ㎡）；Upper Upscale 15'×24'，472 SF（约 43.9 ㎡）。Luxury 档在本次读取的部分里没找到。
+  <a href="https://www.hvs.com/WebContent/bookstore/HVS%20Hotel%20Cost%20Estimating%20Guide%202021.pdf" target="_blank" rel="noopener">https://www.hvs.com/WebContent/bookstore/HVS%20Hotel%20Cost%20Estimating%20Guide%202021.pdf</a>
+- **Ronstedt &amp; Frey 2014**（城市酒店，含卫生间；转引自 Suga 2021 表 2-4）：2★ 17.5 ㎡；3★ 19.0 ㎡；3–4★ 24.0 ㎡；4★ 29.0 ㎡；5★ 35.7 ㎡。
+  <a href="https://web-typo3.modul.ac.at/uploads/files/Theses/Master/Grad_2021/MBA_2021/210926_MBA_Thesis_Robert_Suga.pdf" target="_blank" rel="noopener">https://web-typo3.modul.ac.at/uploads/files/Theses/Master/Grad_2021/MBA_2021/210926_MBA_Thesis_Robert_Suga.pdf</a>
+- **Lawson 1995 / Rutes 等 2001 的平均净客房面积**（转引自 Suga 2021 表 2-2）：经济型旅馆 21.7 ㎡；商务酒店（高档）30 ㎡；豪华五星 36 ㎡；Rutes：中档路边酒店 29 ㎡，一流会议酒店 32 ㎡，奢华度假酒店 39 ㎡。（链接同上）
+- **GB/T 14308—2010《旅游饭店星级的划分与评定》**：四星级、五星级的必备条件是"70%客房的面积（不含卫生间[和门廊]）不小于 20 m²"；评分表按净面积分档：≥14、16、20、24、30、36 m²。
+  <a href="https://banshi.whlyj.beijing.gov.cn/hygl/wenshu/旅游饭店星级的划分及评定.pdf" target="_blank" rel="noopener">https://banshi.whlyj.beijing.gov.cn/hygl/wenshu/旅游饭店星级的划分及评定.pdf</a>
+- **Mews 博客**（未注明来源，可靠性较低）：Economy 160–230 sq ft（约 15–21 ㎡）；Midscale 230–350（约 21–33 ㎡）；Upscale 320–450（约 30–42 ㎡）；Luxury 400+（约 37 ㎡以上）。
+  <a href="https://www.mews.com/en/blog/average-hotel-room-size" target="_blank" rel="noopener">https://www.mews.com/en/blog/average-hotel-room-size</a>
+
+**结论**：经济档 18–24 ㎡ 与 Ronstedt、Lawson 的数据大致相符（美国 HVS 原型偏大，约 28 ㎡）。中档、高端区间可以接受。**奢华 45–70 ㎡ 没有找到可靠来源**：查到的教材数据中，奢华或五星标准间约 36–39 ㎡（Lawson、Rutes、Ronstedt），HVS 的 Upper Upscale 约 44 ㎡。45–70 ㎡ 更像顶级度假村的个案，不宜作为"标准客房"的通用区间。
+
+## 2. 客房开间
+**原有说法**：3.3–3.6 / 3.9–4.5 / 4.5+ m
+
+来源数据：
+- **Ronstedt &amp; Frey 2014 "Typical bay widths"**（转引自 Suga 2021 表 2-4）：2★ 3.20 m；3★ 3.45 m；3–4★ 3.75 m；4★ 3.95 m；5★ 4.40 m（进深 5.75–8.40 m）。
+- **HVS 2021 原型**：Economy 12'（约 3.66 m）；Midscale、Upscale 13'（约 3.96 m）；Upper Upscale 15'（约 4.57 m）。（网址见上）
+
+**结论**：大体一致。按 Ronstedt 的数据，五星开间约 4.4 m，"4.5+ m"略高于欧洲教材，但与 HVS 的 Upper Upscale 15'（4.57 m）相符。经济档 3.3–3.6 m 与 3.20–3.66 m 相符。
+
+## 3. 每间客房分摊的建筑面积（总建筑面积 ÷ 房间数）
+**原有说法**：精选 50–65 / 全服务 80–110 / 奢华 120+ ㎡
+
+来源数据（均转引自 Suga 2021 表 2-2，TGFA/room）：
+- **Lawson 1995**：Budget inn 33；Resort village 44；Commercial/motor hotel 44.3；Business hotel（high-class）62.1；Resort（high-class）63；Deluxe（5★）75 ㎡。
+- **Baud-Bovy &amp; Lawson 1998**：1★ 27.5；2★ 35；3★ 45；4★ 62；5★ 75 ㎡。
+- **Rutes 等 2001**：Roadside inn（mid-scale）50；Roadside inn（first-class）65；Convention hotel（first-class）79；Resort hotel（luxury）97 ㎡。
+- **Ronstedt &amp; Frey 2014**：Standard（3★）40–60；Comfort（3–4★）50–60；First class（4★）60–70；Luxury（5★）90–110（最低值）㎡。
+- **MIT 论文（Berger &amp; Chiofaro，2007）中的 Aloft 原型**：136 间，总面积约 65,000 sq ft（约 478 sq ft/间，约 44 ㎡/间，本文件计算）。
+  <a href="https://dspace.mit.edu/bitstream/handle/1721.1/42012/226316535-MIT.pdf?sequence=2" target="_blank" rel="noopener">https://dspace.mit.edu/bitstream/handle/1721.1/42012/226316535-MIT.pdf?sequence=2</a>
+- HVS 2026 开发成本调查只给每间造价（如精选服务 20 万美元/间，全服务 46.7 万美元/间，奢华 160 万美元以上/间），没有给面积。
+  <a href="https://www.hvs.com/article/10509-HVS-US-Hotel-Development-Cost-Survey-2026" target="_blank" rel="noopener">https://www.hvs.com/article/10509-HVS-US-Hotel-Development-Cost-Survey-2026</a>
+- eCornell SHA622 讲义只说"档次越高，每间面积越大"，具体数值在图表里，没有读到。
+  <a href="https://s3.amazonaws.com/ecornell/content/SHA/SHA622/sha622_metrics.pdf" target="_blank" rel="noopener">https://s3.amazonaws.com/ecornell/content/SHA/SHA622/sha622_metrics.pdf</a>
+
+**结论**：精选服务 50–65 ㎡ 偏高：Aloft 原型约 44 ㎡，Lawson 的商务或汽车旅馆约 44 ㎡，一般在 45–60 ㎡左右。全服务 80–110 ㎡ 处在高位：Rutes 的会议酒店约 79 ㎡，Lawson 的高档商务酒店约 62 ㎡。奢华 120+ ㎡ 没有找到直接来源：查到的上限是 Rutes 的奢华度假酒店 97 ㎡、Ronstedt 的五星 90–110 ㎡（最低值）。建议改为"奢华约 90–110 ㎡ 以上"，并注明不同来源差异较大。
+
+## 4. 客房区占总面积比例
+**原有说法**：全服务酒店 55–70%
+
+来源数据：
+- **Penner 2004 "Hotel space program"**（转引自 Suga 2021 表 2-3）：Motel/economy 90%；All-suite 80%；Urban business hotel 76%；Resort 70%；Convention hotel 65%。
+- **MIT 论文 2007**：Aloft 约 80% 为客房；Wyndham 全服务原型"only 60%"为客房（引自 Wyndham 宣传册）。
+- **eCornell SHA622**：不给典型百分比，只说客房占比通常随规模、复杂度和档次的提高而下降；客房层平面效率（FER，净客房面积 ÷ 客房层总面积）通常为 70–80%。
+
+**结论**：55–70% 偏低。Penner 的数据中，全服务城市商务酒店约 76%，度假酒店 70%，会议酒店 65%；只有 Wyndham 原型低到 60%。55% 没有找到依据。建议改为"全服务约 60–76%（会议型偏低，城市商务型偏高）"。
+
+## 5. 宴会厅净高
+**原有说法**：6–9 m
+
+来源数据：
+- **HVS 2021 Upscale 原型**：宴会厅 75'×114'（8,550 SF，可分 3 区），"Ceiling 18' AFF, coffered"（约 5.5 m）。Midscale 档写明一般不设宴会厅。
+- **网易号上一家陕西装修公司的文章**（自媒体，可靠性低）：宴会厅最低净高 ≥ 4.2 m，建议 4.8–6 m，低于 3.6 m 会显得压抑。
+  <a href="https://m.163.com/dy/article/L3DV79H80553X06O.html" target="_blank" rel="noopener">https://m.163.com/dy/article/L3DV79H80553X06O.html</a>
+- CoStar 和 Lodging Magazine 关于宴会厅设计的文章都没有给出净高数值。
+
+**结论**：6–9 m **未找到可靠来源**。唯一的行业原型数据是 HVS 高端酒店约 5.5 m。6–9 m 可能适用于大型会议酒店的大宴会厅，但没有查到出处。建议写成"约 5.5 m 起（HVS 高端原型），大型宴会厅更高，未核实具体数值"。
+
+## 6. 餐厅每座面积
+**原有说法**：1.5–2 ㎡/座
+
+来源数据：
+- **Marriott Hotels &amp; Resorts Hotel Design Standards，Module 3 Food &amp; Beverage（2013-01，issuu 上的用户上传件）**，毛面积：Fine dining 2.6–2.8 ㎡（28–30 sq ft）/座；Casual 2.2–2.4 ㎡；Specialty 2.0–2.2 ㎡；酒廊 2.6 ㎡。
+  <a href="https://issuu.com/hoang.phung/docs/03-mhr_intl-module_3_food_and_bever" target="_blank" rel="noopener">https://issuu.com/hoang.phung/docs/03-mhr_intl-module_3_food_and_bever</a>
+- **Toast 博客**（转引 Chron、TotalFood 等）：全服务 12–15 sq ft/座（约 1.1–1.4 ㎡）；Fine dining 18–20 sq ft（约 1.7–1.9 ㎡）；宴会式最低约 10 sq ft（约 0.9 ㎡）。这些是用餐区净面积的口径。
+  <a href="https://pos.toasttab.com/blog/on-the-line/average-restaurant-square-footage" target="_blank" rel="noopener">https://pos.toasttab.com/blog/on-the-line/average-restaurant-square-footage</a>
+- **HVS 2021 原型**（本文件按面积 ÷ 座位数计算）：Midscale 68 座、1,296 SF（约 19 sf，约 1.8 ㎡/座）；Upscale 140 座、3,000 SF（约 21 sf，约 2.0 ㎡/座）。
+
+**结论**：1.5–2 ㎡ 作为用餐区净面积基本合理。如果按酒店品牌标准的毛面积口径，Marriott 为 2.0–2.8 ㎡/座。建议注明口径（净面积还是毛面积）。
+
+## 7. 宴会前厅占宴会厅的比例
+**原有说法**：30–50%
+
+来源数据：
+- **HVS 2021 Upscale 原型**：宴会厅 8,550 SF，前厅 "approximately 20' to 25'-wide (7,250 SF)"，前厅约为宴会厅的 85%（本文件计算），前厅吊顶 12' AFF。
+- **CoStar《A Tale of Two Ballroom Designs》**：没有给前厅比例，建议在宴会厅三面设前厅；储藏间为宴会厅面积的 10–15%。
+  <a href="https://www.costar.com/article/651014518/a-tale-of-two-ballroom-designs" target="_blank" rel="noopener">https://www.costar.com/article/651014518/a-tale-of-two-ballroom-designs</a>
+
+**结论**：30–50% **未找到可靠来源**。HVS 高端原型的比例远高于此（约 85%）。建议不写固定比例，或注明"未核实"。
+
+## 8. 客房照明色温
+**原有说法**：2700–3000K
+
+来源数据：
+- **LODGING Magazine，"A Brighter Stay: Best Practices for Guestroom Lighting"**（Unitop Lighting 的 Peter Wu）："Most guestrooms use warm white in the 2,700K to 3,000K range for general and bedside lighting"；"Vanity lighting is often set slightly cooler, around 3,000K to 3,500K."
+  <a href="https://lodgingmagazine.com/a-brighter-stay-best-practices-for-guestroom-lighting/" target="_blank" rel="noopener">https://lodgingmagazine.com/a-brighter-stay-best-practices-for-guestroom-lighting/</a>
+- 没有查到品牌官方标准中的色温数值（Marriott 2013 标准的已读部分没有 Kelvin 值）。
+
+**结论**：2700–3000K 与行业媒体说法一致。可以补充一点：梳妆镜或卫生间镜前灯常用 3000–3500K。
+</pre></div></body></html>
